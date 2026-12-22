@@ -1,0 +1,33 @@
+{
+  "source": "Cinema 08 reusable collection appended into factory-empty Blender file",
+  "objects": 82,
+  "bones": 35,
+  "native_grooms": 12,
+  "paw_parts": 38,
+  "tail_tip_fibres": 640,
+  "pose_assets": {
+    "Playful bound": {
+      "fcurves": 350,
+      "max_pose_value_error": 4.957885657574934e-09,
+      "minimum_pad_height_BU": 0.3451696038246155
+    },
+    "Mid stride": {
+      "fcurves": 350,
+      "max_pose_value_error": 4.931335340074838e-09,
+      "minimum_pad_height_BU": -0.0051811994053423405
+    },
+    "Curious sniff": {
+      "fcurves": 350,
+      "max_pose_value_error": 4.877014125881374e-09,
+      "minimum_pad_height_BU": 0.00040641071973368526
+    },
+    "Attentive stand": {
+      "fcurves": 350,
+      "max_pose_value_error": 4.967956490631309e-09,
+      "minimum_pad_height_BU": 0.0006955722346901894
+    }
+  },
+  "external_images": 0,
+  "studio_dependencies": 0,
+  "blink_controls_and_drivers": "verified"
+}
