@@ -1,0 +1,79 @@
+{
+  "baseline": {
+    "edge_mean": 0.04134978503272681,
+    "edge_p95": 0.1754662835974677,
+    "edge_p99": 0.39851986584348736,
+    "area_mean": 0.07014021463990672,
+    "area_p99": 0.6255623750981973,
+    "max_displacement_BU": 0.0,
+    "max_outside_mask_displacement_BU": 0.0
+  },
+  "chosen": {
+    "edge_mean": 0.0387991338867741,
+    "edge_p95": 0.16158180306218223,
+    "edge_p99": 0.3378778142203288,
+    "area_mean": 0.07138723243354468,
+    "area_p99": 0.615804164581521,
+    "max_displacement_BU": 0.06612798878679649,
+    "max_outside_mask_displacement_BU": 0.0,
+    "factor": 0.8,
+    "iterations": 24
+  },
+  "holdout_before": {
+    "edge_mean": 0.04348485568194921,
+    "edge_p95": 0.17959823880319337,
+    "edge_p99": 0.3986877418314683,
+    "area_mean": 0.07283683723565897,
+    "area_p99": 0.6594386623776571,
+    "max_displacement_BU": 0.0,
+    "max_outside_mask_displacement_BU": 0.0
+  },
+  "holdout_after": {
+    "edge_mean": 0.04065797080962536,
+    "edge_p95": 0.16532027437038657,
+    "edge_p99": 0.3427158418013455,
+    "area_mean": 0.07472386168794334,
+    "area_p99": 0.6523998745520746,
+    "max_displacement_BU": 0.058721180594079415,
+    "max_outside_mask_displacement_BU": 0.0
+  },
+  "training_poses": 23,
+  "holdout_poses": 16,
+  "masked_vertices": 8682,
+  "locked_vertices": 3692,
+  "rest_check": {
+    "rest_max_delta_BU": 7.177349673981843e-07,
+    "mask_vertices": 8682,
+    "locked_vertices": 3692,
+    "factor": 0.800000011920929,
+    "iterations": 24
+  },
+  "append": {
+    "poses": {
+      "LP Pose | Playful bound": {
+        "max_delta_BU": 0.021298445761203766,
+        "locked_max_delta_BU": 0.0
+      },
+      "LP Pose | Mid stride": {
+        "max_delta_BU": 0.030554700642824173,
+        "locked_max_delta_BU": 0.0
+      },
+      "LP Pose | Curious sniff": {
+        "max_delta_BU": 0.011444337666034698,
+        "locked_max_delta_BU": 0.0
+      },
+      "LP Pose | Attentive stand": {
+        "max_delta_BU": 0.0023961251135915518,
+        "locked_max_delta_BU": 0.0
+      }
+    },
+    "native_grooms": 12,
+    "objects": 88
+  },
+  "preservation": {
+    "original_object_records": 88,
+    "original_actions": 8,
+    "scenes": 2,
+    "identical_original_records": true
+  }
+}
