@@ -1,0 +1,45 @@
+{
+  "asset": {
+    "objects": 89,
+    "actions": 8,
+    "scenes": 2,
+    "all_records_exact_except_guard_group_weights": true,
+    "modified_density_vertices": 44,
+    "modified_length_vertices": 44,
+    "unchanged_other_groups": 5,
+    "lid_rest_coordinate_points_per_side": 1690
+  },
+  "master": {
+    "objects": 89,
+    "actions": 50,
+    "scenes": 19,
+    "all_records_exact_except_guard_group_weights": true,
+    "modified_density_vertices": 44,
+    "modified_length_vertices": 44,
+    "unchanged_other_groups": 5,
+    "lid_rest_coordinate_points_per_side": 1690
+  },
+  "before_asset_clearance": {
+    "pose_frame_cases": 15,
+    "eye_side_cases": 30,
+    "parent_key_samples": 1050000,
+    "intruding_key_samples": 90,
+    "min_near_exposed_globe_BU": 0.001539575052447617
+  },
+  "after_asset_clearance": {
+    "pose_frame_cases": 15,
+    "eye_side_cases": 30,
+    "parent_key_samples": 1050000,
+    "intruding_key_samples": 0,
+    "min_near_exposed_globe_BU": 0.009225898422300816
+  },
+  "after_master_clearance": {
+    "pose_frame_cases": 57,
+    "eye_side_cases": 114,
+    "parent_key_samples": 3990000,
+    "intruding_key_samples": 0,
+    "min_near_exposed_globe_BU": 0.009200522676110268
+  },
+  "append_and_manual_controls": "passed",
+  "limitations": "Evaluated parent guide key samples only, not continuous guide segments, interpolated child hairs, or every animation frame."
+}
