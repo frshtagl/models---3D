@@ -1,0 +1,31 @@
+{
+  "asset": {
+    "exact_object_records": 93,
+    "exact_actions": 8,
+    "exact_scenes": 2,
+    "unchanged_materials": 33,
+    "changed_materials": [
+      "LP | Pebbled natural nose"
+    ],
+    "nostril_lining_and_nose_polygon_material_indices_exact": true
+  },
+  "master": {
+    "exact_object_records": 93,
+    "exact_actions": 50,
+    "exact_scenes": 19,
+    "unchanged_materials": 68,
+    "changed_materials": [
+      "LP | Pebbled natural nose"
+    ],
+    "nostril_lining_and_nose_polygon_material_indices_exact": true
+  },
+  "vibrissa_regression": {
+    "pose_cases": 25,
+    "contacts": 250,
+    "max_root_BU": 0.0010198353556916118,
+    "max_patch_BU": 0.0004905266687273979,
+    "sampled_shaft_centerline_intrusions": 0
+  },
+  "append_and_manual_controls": "passed",
+  "geometry": "No displacement, original 3956 nose vertices and 3896 faces unchanged."
+}
