@@ -1,0 +1,216 @@
+{
+  ".L": [
+    {
+      "index": 0,
+      "target": "Soft cream lip pads and lower muzzle",
+      "old_root_distance_BU": 0.008067279122769833,
+      "root_anchor": {
+        "ids": [
+          466,
+          2852,
+          465
+        ],
+        "weights": [
+          0.19589706179883504,
+          0.03476258770746747,
+          0.7693403504936975
+        ]
+      },
+      "patch_center_index": 0,
+      "whisker_ring_index": 0,
+      "strand_rings": 41,
+      "strand_sides": 8
+    },
+    {
+      "index": 1,
+      "target": "Soft cream lip pads and lower muzzle",
+      "old_root_distance_BU": 0.017307793721556664,
+      "root_anchor": {
+        "ids": [
+          2830,
+          1511,
+          1510
+        ],
+        "weights": [
+          1.106435695431146e-05,
+          0.9603756048286543,
+          0.03961333081439144
+        ]
+      },
+      "patch_center_index": 61,
+      "whisker_ring_index": 328,
+      "strand_rings": 41,
+      "strand_sides": 8
+    },
+    {
+      "index": 2,
+      "target": "Cranium \u2022 crown, brow, cheeks and nasal bridge",
+      "old_root_distance_BU": 0.013250306248664856,
+      "root_anchor": {
+        "ids": [
+          4914,
+          4915,
+          1400
+        ],
+        "weights": [
+          0.36712109082620825,
+          0.6264361231753652,
+          0.006442785998426518
+        ]
+      },
+      "patch_center_index": 122,
+      "whisker_ring_index": 656,
+      "strand_rings": 41,
+      "strand_sides": 8
+    },
+    {
+      "index": 3,
+      "target": "Cranium \u2022 crown, brow, cheeks and nasal bridge",
+      "old_root_distance_BU": 0.021962769329547882,
+      "root_anchor": {
+        "ids": [
+          468,
+          414,
+          297
+        ],
+        "weights": [
+          -1.5481561843611047e-07,
+          0.5630877748370052,
+          0.4369123799786132
+        ]
+      },
+      "patch_center_index": 183,
+      "whisker_ring_index": 984,
+      "strand_rings": 41,
+      "strand_sides": 8
+    },
+    {
+      "index": 4,
+      "target": "Soft cream lip pads and lower muzzle",
+      "old_root_distance_BU": 0.023371217772364616,
+      "root_anchor": {
+        "ids": [
+          2837,
+          2841,
+          2840
+        ],
+        "weights": [
+          0.15698675892956876,
+          0.3830066074764869,
+          0.4600066335939444
+        ]
+      },
+      "patch_center_index": 244,
+      "whisker_ring_index": 1312,
+      "strand_rings": 41,
+      "strand_sides": 8
+    }
+  ],
+  ".R": [
+    {
+      "index": 0,
+      "target": "Soft cream lip pads and lower muzzle",
+      "old_root_distance_BU": 0.008067099377512932,
+      "root_anchor": {
+        "ids": [
+          3022,
+          496,
+          495
+        ],
+        "weights": [
+          0.03694727726179081,
+          0.15895879001001417,
+          0.804093932728195
+        ]
+      },
+      "patch_center_index": 0,
+      "whisker_ring_index": 0,
+      "strand_rings": 41,
+      "strand_sides": 8
+    },
+    {
+      "index": 1,
+      "target": "Soft cream lip pads and lower muzzle",
+      "old_root_distance_BU": 0.017307734116911888,
+      "root_anchor": {
+        "ids": [
+          857,
+          3038,
+          856
+        ],
+        "weights": [
+          0.9603866657306557,
+          1.0597625502534204e-05,
+          0.039602736643841875
+        ]
+      },
+      "patch_center_index": 61,
+      "whisker_ring_index": 328,
+      "strand_rings": 41,
+      "strand_sides": 8
+    },
+    {
+      "index": 2,
+      "target": "Cranium \u2022 crown, brow, cheeks and nasal bridge",
+      "old_root_distance_BU": 0.013251248747110367,
+      "root_anchor": {
+        "ids": [
+          5066,
+          5067,
+          2191
+        ],
+        "weights": [
+          0.6315684766073899,
+          0.36308908088232933,
+          0.005342442510280838
+        ]
+      },
+      "patch_center_index": 122,
+      "whisker_ring_index": 656,
+      "strand_rings": 41,
+      "strand_sides": 8
+    },
+    {
+      "index": 3,
+      "target": "Cranium \u2022 crown, brow, cheeks and nasal bridge",
+      "old_root_distance_BU": 0.021962717175483704,
+      "root_anchor": {
+        "ids": [
+          1217,
+          315,
+          1991
+        ],
+        "weights": [
+          0.5630685244163622,
+          0.43693141354938264,
+          6.20342550857167e-08
+        ]
+      },
+      "patch_center_index": 183,
+      "whisker_ring_index": 984,
+      "strand_rings": 41,
+      "strand_sides": 8
+    },
+    {
+      "index": 4,
+      "target": "Soft cream lip pads and lower muzzle",
+      "old_root_distance_BU": 0.023367933928966522,
+      "root_anchor": {
+        "ids": [
+          3027,
+          3031,
+          3030
+        ],
+        "weights": [
+          0.157212103829337,
+          0.6067235240479346,
+          0.23606437212272838
+        ]
+      },
+      "patch_center_index": 244,
+      "whisker_ring_index": 1312,
+      "strand_rings": 41,
+      "strand_sides": 8
+    }
+  ]
+}

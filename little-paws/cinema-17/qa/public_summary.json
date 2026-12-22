@@ -1,0 +1,42 @@
+{
+  "asset": {
+    "original_records": 89,
+    "new_objects": 4,
+    "hidden_legacy_beads_and_curves": 20,
+    "original_actions": 8,
+    "scenes": 2,
+    "pose_frame_cases": 25,
+    "root_contacts": 250,
+    "maximum_root_BU": 0.0010198353556916118,
+    "maximum_patch_BU": 0.0004905266687273979,
+    "maximum_root_patch_sep_BU": 0.0005307551679125308,
+    "sampled_shaft_centerline_intrusions": 0
+  },
+  "master": {
+    "original_records": 89,
+    "new_objects": 4,
+    "hidden_legacy_beads_and_curves": 20,
+    "original_actions": 50,
+    "scenes": 19,
+    "pose_frame_cases": 57,
+    "root_contacts": 570,
+    "maximum_root_BU": 0.0010199706302955747,
+    "maximum_patch_BU": 0.0004910565330646932,
+    "maximum_root_patch_sep_BU": 0.0005310179241472247,
+    "sampled_shaft_centerline_intrusions": 0
+  },
+  "before_neutral_root_distances_BU": [
+    0.008067279122769833,
+    0.017307793721556664,
+    0.013250306248664856,
+    0.021962769329547882,
+    0.023371217772364616,
+    0.008067099377512932,
+    0.017307734116911888,
+    0.013251248747110367,
+    0.021962717175483704,
+    0.023367933928966522
+  ],
+  "append_and_manual_controls": "passed",
+  "limitations": "Sampled evaluated root and patch surfaces plus shaft centerline rings after first two rings, not every strand surface point or animation frame."
+}
