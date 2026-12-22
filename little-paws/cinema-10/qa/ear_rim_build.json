@@ -1,0 +1,14 @@
+{
+  "Pendant ear \u2022 groom surface .L": {
+    "fibers": 820,
+    "path_vertices": 4920,
+    "path_edges": 4100,
+    "surface_bound": true
+  },
+  "Pendant ear \u2022 groom surface .R": {
+    "fibers": 820,
+    "path_vertices": 4920,
+    "path_edges": 4100,
+    "surface_bound": true
+  }
+}
