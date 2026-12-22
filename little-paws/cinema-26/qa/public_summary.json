@@ -1,0 +1,22 @@
+{
+  "original_actions_exact": 50,
+  "original_scenes_exact": 19,
+  "original_object_records": 93,
+  "targeted_mesh_records": 40,
+  "all_19_scene_midpoint_bone_camera_records_exact": true,
+  "pad_material_signatures_exact": true,
+  "dense_original_motion_contact_records_exact": true,
+  "stance_sample_pairs": 678,
+  "sole_samples": 936,
+  "p95_support_drift_BU": 0.000108,
+  "master_eye_cases": 57,
+  "sampled_eye_intrusions": 0,
+  "master_vibrissa_cases": 57,
+  "max_whisker_root_separation_BU": 0.001020959229208529,
+  "sampled_whisker_shaft_intrusions": 0,
+  "ear_cases": 24,
+  "max_ear_root_BU": 0.0008294257568195462,
+  "tail_cases": 12,
+  "max_tail_root_BU": 0.002916935132816434,
+  "library_sha256": "83a738614b2ac1313057c67a00347074dd3368c0482c93cd29bb42b4b00515dc"
+}
