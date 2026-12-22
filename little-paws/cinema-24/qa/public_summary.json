@@ -1,0 +1,305 @@
+{
+  "new_actions": 8,
+  "original_objects_scenes_actions_unchanged": {
+    "objects": 93,
+    "scenes": 2,
+    "actions": 11
+  },
+  "motion_tests": {
+    "Walk": {
+      "tested_frames_per_variant": 49,
+      "stance_pairs": 136,
+      "p95_stance_drift_BU": 5.999431173718126e-07,
+      "minimum_sole_BU": 0.0006952328840270638,
+      "max_bone_length_delta_before_BU": 0.022651419416817586,
+      "max_bone_length_delta_after_BU": 5.598110390803157e-07,
+      "max_airborne_all_pad_min_BU": 0.0006962882471270859,
+      "clearance": {
+        "minimum_paw_head_distance_BU": 0.8862016089918572,
+        "minimum_pad_AABB_axis_separation_BU": 0.5290159285068512,
+        "detected_surface_intersections": []
+      },
+      "skin_strain_initial": {
+        "frames": 49,
+        "pooled_p99_edge_log_strain": 0.1905508828938825,
+        "pooled_p99_area_log_strain": 0.3381805045013252,
+        "worst_edge": 1.321996182309461,
+        "worst_area": 4.60152362080647,
+        "worst_frames": [
+          [
+            1.321996182309461,
+            27,
+            21330,
+            3.8934789922923763
+          ],
+          [
+            1.321996182309461,
+            3,
+            21330,
+            3.8934789922923763
+          ],
+          [
+            1.2954970198706786,
+            39,
+            3061,
+            4.60152362080647
+          ]
+        ]
+      },
+      "skin_strain_final": {
+        "frames": 49,
+        "pooled_p99_edge_log_strain": 0.19301642329356505,
+        "pooled_p99_area_log_strain": 0.3975953159118992,
+        "worst_edge": 2.248796719096841,
+        "worst_area": 4.155171906004924,
+        "worst_frames": [
+          [
+            2.248796719096841,
+            4,
+            10476,
+            4.136301423775893
+          ],
+          [
+            2.248795097623646,
+            28,
+            10476,
+            4.136433490111728
+          ],
+          [
+            2.0557923048532687,
+            40,
+            1514,
+            4.049240503951868
+          ]
+        ]
+      },
+      "repeat": {
+        "cyclic": true,
+        "max_repeat_bone_matrix_delta": 0.0,
+        "max_travel_repeat_error_BU": 1.4201454412443582e-07
+      }
+    },
+    "Trot": {
+      "tested_frames_per_variant": 43,
+      "stance_pairs": 72,
+      "p95_stance_drift_BU": 7.187258935766817e-07,
+      "minimum_sole_BU": 0.0006953198462724686,
+      "max_bone_length_delta_before_BU": 0.1028577809440876,
+      "max_bone_length_delta_after_BU": 4.7078050824378437e-07,
+      "max_airborne_all_pad_min_BU": 0.0006965420907363296,
+      "clearance": {
+        "minimum_paw_head_distance_BU": 0.9668028089553138,
+        "minimum_pad_AABB_axis_separation_BU": 0.5288368761539459,
+        "detected_surface_intersections": []
+      },
+      "skin_strain_initial": {
+        "frames": 43,
+        "pooled_p99_edge_log_strain": 0.42201992040138947,
+        "pooled_p99_area_log_strain": 0.6199459318610243,
+        "worst_edge": 1.3739876996475875,
+        "worst_area": 4.346754467607634,
+        "worst_frames": [
+          [
+            1.3739876996475875,
+            39,
+            17715,
+            3.4724904394290292
+          ],
+          [
+            1.3739876996475875,
+            25,
+            17715,
+            3.4724904394290292
+          ],
+          [
+            1.3739876996475875,
+            11,
+            17715,
+            3.4724904394290292
+          ]
+        ]
+      },
+      "skin_strain_final": {
+        "frames": 43,
+        "pooled_p99_edge_log_strain": 0.4478224105033815,
+        "pooled_p99_area_log_strain": 0.7153894182320951,
+        "worst_edge": 2.0943492989999273,
+        "worst_area": 5.746387930970373,
+        "worst_frames": [
+          [
+            2.0943492989999273,
+            16,
+            23906,
+            3.868214138347667
+          ],
+          [
+            2.0943488298793147,
+            2,
+            23906,
+            3.868197505808528
+          ],
+          [
+            2.094331601062846,
+            30,
+            23906,
+            3.8682253224050656
+          ]
+        ]
+      },
+      "repeat": {
+        "cyclic": true,
+        "max_repeat_bone_matrix_delta": 0.0,
+        "max_travel_repeat_error_BU": 2.0421069635290223e-07
+      }
+    },
+    "Gallop": {
+      "tested_frames_per_variant": 41,
+      "stance_pairs": 20,
+      "p95_stance_drift_BU": 0.0011141091492672993,
+      "minimum_sole_BU": 0.0006954389973543584,
+      "max_bone_length_delta_before_BU": 0.2321218580177452,
+      "max_bone_length_delta_after_BU": 3.522743366368708e-05,
+      "max_airborne_all_pad_min_BU": 0.08551280945539474,
+      "clearance": {
+        "minimum_paw_head_distance_BU": 0.85996879835151,
+        "minimum_pad_AABB_axis_separation_BU": 0.5244555771350861,
+        "detected_surface_intersections": []
+      },
+      "skin_strain_initial": {
+        "frames": 41,
+        "pooled_p99_edge_log_strain": 0.5397553209687067,
+        "pooled_p99_area_log_strain": 0.8796386477904494,
+        "worst_edge": 1.6904608684178482,
+        "worst_area": 4.385441137920898,
+        "worst_frames": [
+          [
+            1.6904608684178482,
+            38,
+            9716,
+            3.605354293780307
+          ],
+          [
+            1.6904448488427204,
+            18,
+            9716,
+            3.6052975895006916
+          ],
+          [
+            1.6904404144813405,
+            28,
+            9716,
+            3.60538705472033
+          ]
+        ]
+      },
+      "skin_strain_final": {
+        "frames": 41,
+        "pooled_p99_edge_log_strain": 0.5778346662802857,
+        "pooled_p99_area_log_strain": 0.906516589821875,
+        "worst_edge": 1.7808427092138608,
+        "worst_area": 4.48046878910526,
+        "worst_frames": [
+          [
+            1.7808427092138608,
+            39,
+            22364,
+            3.197970015230534
+          ],
+          [
+            1.7808427092138608,
+            29,
+            22364,
+            3.197970015230534
+          ],
+          [
+            1.7808427092138608,
+            9,
+            22364,
+            3.1980016864456586
+          ]
+        ]
+      },
+      "repeat": {
+        "cyclic": true,
+        "max_repeat_bone_matrix_delta": 0.0,
+        "max_travel_repeat_error_BU": 4.906585235886496e-07
+      }
+    },
+    "Leap": {
+      "tested_frames_per_variant": 61,
+      "stance_pairs": 11,
+      "p95_stance_drift_BU": 0.0011136829912865697,
+      "minimum_sole_BU": 0.0006954077980481088,
+      "max_bone_length_delta_before_BU": 0.38990638261774035,
+      "max_bone_length_delta_after_BU": 3.522743366368708e-05,
+      "max_airborne_all_pad_min_BU": 1.1170343160629272,
+      "clearance": {
+        "minimum_paw_head_distance_BU": 0.8590032517164028,
+        "minimum_pad_AABB_axis_separation_BU": 0.5243273675441742,
+        "detected_surface_intersections": []
+      },
+      "skin_strain_initial": {
+        "frames": 61,
+        "pooled_p99_edge_log_strain": 0.5222976135865004,
+        "pooled_p99_area_log_strain": 0.7995779142194338,
+        "worst_edge": 2.1617516389043057,
+        "worst_area": 5.178751212399456,
+        "worst_frames": [
+          [
+            2.1617516389043057,
+            46,
+            16070,
+            3.656511332023466
+          ],
+          [
+            1.9039343128683002,
+            17,
+            9716,
+            2.58693736220164
+          ],
+          [
+            1.8542760032699246,
+            18,
+            22364,
+            3.8919072883686203
+          ]
+        ]
+      },
+      "skin_strain_final": {
+        "frames": 61,
+        "pooled_p99_edge_log_strain": 0.5484408952151056,
+        "pooled_p99_area_log_strain": 1.013854467596324,
+        "worst_edge": 2.7646755425816356,
+        "worst_area": 5.963480522183918,
+        "worst_frames": [
+          [
+            2.7646755425816356,
+            31,
+            23682,
+            3.958292144959587
+          ],
+          [
+            2.609882427354639,
+            32,
+            13317,
+            3.995383803008007
+          ],
+          [
+            2.5347896199282562,
+            20,
+            23682,
+            4.109682309521029
+          ]
+        ]
+      },
+      "repeat": {
+        "cyclic": false,
+        "max_repeat_bone_matrix_delta": 0.0,
+        "max_travel_repeat_error_BU": 0.0
+      }
+    }
+  },
+  "selected_tuck_mix": 0.6,
+  "sampled_foot_surface_intersections": 0,
+  "source_reproducibility": "Sanitized procedural source. Authored curve coordinate/interpolation comparison and repeat checks."
+}
