@@ -1,0 +1,73 @@
+{
+  "fibers_per_side": 1400,
+  "total_fibers": 2800,
+  "ear_side_cases": 36,
+  "max_root_separation_BU": 0.0010671039344742894,
+  "exposed_eye_intrusions": 0.0,
+  "native_length_changed_vertices": {
+    ".L": 231,
+    ".R": 231
+  },
+  "original_asset_records": {
+    "old_actions_preserved": 8,
+    "scenes_preserved": 2,
+    "objects_preserved": 89,
+    "changed_records": {
+      "Cinema 10 \u2022 soft front ear rim .L": [
+        "groups",
+        "verts"
+      ],
+      "Cinema 10 \u2022 soft front ear rim .R": [
+        "groups",
+        "verts"
+      ],
+      "Pendant ear \u2022 groom surface .L": [
+        "groups"
+      ],
+      "Pendant ear \u2022 groom surface .R": [
+        "groups"
+      ]
+    }
+  },
+  "append": {
+    "ear_rim_bind": "verified",
+    "muzzle_followers": "verified",
+    "source": "Cinema 14 reusable collection appended into factory-empty Blender file",
+    "objects": 89,
+    "bones": 35,
+    "native_grooms": 12,
+    "paw_parts": 38,
+    "tail_tip_fibres": 1680,
+    "pose_assets": {
+      "Playful bound": {
+        "fcurves": 350,
+        "max_pose_value_error": 4.957885657574934e-09,
+        "minimum_pad_height_BU": 0.3451696038246155
+      },
+      "Mid stride": {
+        "fcurves": 350,
+        "max_pose_value_error": 4.931335340074838e-09,
+        "minimum_pad_height_BU": -0.0051811994053423405
+      },
+      "Curious sniff": {
+        "fcurves": 350,
+        "max_pose_value_error": 4.877014125881374e-09,
+        "minimum_pad_height_BU": 0.00040641071973368526
+      },
+      "Attentive stand": {
+        "fcurves": 350,
+        "max_pose_value_error": 4.967956490631309e-09,
+        "minimum_pad_height_BU": 0.0006955722346901894
+      }
+    },
+    "external_images": 0,
+    "studio_dependencies": 0,
+    "blink_controls_and_drivers": "verified"
+  },
+  "manual_controls": {
+    "Pendant ear \u2022 groom surface .L": "manual slider unchanged on frame evaluation; old Action detached from reusable asset",
+    "Pendant ear \u2022 groom surface .R": "manual slider unchanged on frame evaluation; old Action detached from reusable asset",
+    "Upper eyelid \u2022 Blink key .L": "manual slider unchanged on frame evaluation; old Action detached from reusable asset",
+    "Upper eyelid \u2022 Blink key .R": "manual slider unchanged on frame evaluation; old Action detached from reusable asset"
+  }
+}
