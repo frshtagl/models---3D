@@ -1,0 +1,16 @@
+{
+  ".L": {
+    "samples": 121,
+    "vertices": 847,
+    "quads": 720,
+    "max_width_BU": 0.0078,
+    "surface_offset_BU": 0.00065
+  },
+  ".R": {
+    "samples": 121,
+    "vertices": 847,
+    "quads": 720,
+    "max_width_BU": 0.0078,
+    "surface_offset_BU": 0.00065
+  }
+}
