@@ -1,0 +1,127 @@
+{
+  "original_deformation_and_groom_groups_exact": true,
+  "original_body_topology_and_all_other_object_records_exact": true,
+  "original_actions_exact": 11,
+  "original_scenes": 2,
+  "new_mask_active_vertices": 9178,
+  "locked_vertices": 3196,
+  "max_all_pose_displacement_BU": 0.10984139889478683,
+  "max_locked_BU": 0,
+  "max_distal_BU": 0,
+  "rest_identity_BU": 7.539457464619588e-07,
+  "selected": {
+    "blend": 0.5,
+    "factor": 0.85,
+    "iterations": 30,
+    "notch": 0.82
+  },
+  "training_before": {
+    "edge_p99": 0.586936251064302,
+    "area_p99": 1.0267121541386233,
+    "worst_edge": 2.231038715506888,
+    "worst_area": 4.577632220829387,
+    "global_edge_p99": 0.5067674488741208
+  },
+  "training_after": {
+    "edge_p99": 0.5276922654425307,
+    "area_p99": 0.9866908545443869,
+    "worst_edge": 1.9695766510874073,
+    "worst_area": 3.822996998739137,
+    "global_edge_p99": 0.4658083568940702
+  },
+  "holdout_before": {
+    "edge_p99": 0.41939706422398715,
+    "area_p99": 0.7773090060462906,
+    "worst_edge": 2.4038724099294377,
+    "worst_area": 5.300496319779474,
+    "global_edge_p99": 0.35046532671414116
+  },
+  "holdout_after": {
+    "edge_p99": 0.3576080759618621,
+    "area_p99": 0.7578769975287264,
+    "worst_edge": 2.039304872886938,
+    "worst_area": 4.7446088635167145,
+    "global_edge_p99": 0.30697505349523946
+  },
+  "individual_new_poses": {
+    "Trot diagonal reach": {
+      "before": {
+        "edge_p99": 0.6793112774321465,
+        "edge_max": 2.231038715506888,
+        "area_p99": 1.1710862494896361,
+        "area_max": 3.5190881862718206,
+        "global_edge_p99": 0.5446484275184817
+      },
+      "after": {
+        "edge_p99": 0.5832674266975316,
+        "edge_max": 1.7166167216937034,
+        "area_p99": 1.2174038395708748,
+        "area_max": 3.706287302381931,
+        "global_edge_p99": 0.49431475184468077
+      }
+    },
+    "Gallop extended suspension": {
+      "before": {
+        "edge_p99": 0.6251774605571551,
+        "edge_max": 1.4318143030045019,
+        "area_p99": 0.8284109832487662,
+        "area_max": 1.514119403821941,
+        "global_edge_p99": 0.49589590174783005
+      },
+      "after": {
+        "edge_p99": 0.5551602897129061,
+        "edge_max": 1.0332756142021944,
+        "area_p99": 0.7185463031957398,
+        "area_max": 1.165172966111918,
+        "global_edge_p99": 0.4829861597282453
+      }
+    },
+    "Gathered leap": {
+      "before": {
+        "edge_p99": 0.7584701291553138,
+        "edge_max": 1.6057049808915336,
+        "area_p99": 1.5800239262354754,
+        "area_max": 4.577632220829387,
+        "global_edge_p99": 0.692073077544392
+      },
+      "after": {
+        "edge_p99": 0.6636849673934205,
+        "edge_max": 1.9695766510874073,
+        "area_p99": 1.5589603331292698,
+        "area_max": 3.822996998739137,
+        "global_edge_p99": 0.6081922548037524
+      }
+    }
+  },
+  "read_only_master_sample": {
+    "frames_sampled": 12,
+    "before": {
+      "edge_p99": 0.5715252846528318,
+      "area_p99": 0.9044140534313461,
+      "edge_max": 2.3760908359949724,
+      "area_max": 3.775039677061742
+    },
+    "after": {
+      "edge_p99": 0.5341721220410824,
+      "area_p99": 0.8487529795322312,
+      "edge_max": 1.887652104376525,
+      "area_max": 3.7540957304150337
+    },
+    "max_displacement_BU": 0.1112815643010758,
+    "max_outside_mask_BU": 0.0,
+    "max_distal_BU": 0.0,
+    "master_saved": false
+  },
+  "private_master_byte_identical": true,
+  "paw_contact_records_all_7_poses_exact": true,
+  "eye_pose_expression_cases": 24,
+  "sampled_eye_guide_intrusions": 0,
+  "ear_side_pose_morph_cases": 42,
+  "ear_max_root_separation_BU": 0.0010883318027481437,
+  "tail_pose_cases": 8,
+  "tail_max_root_separation_BU": 0.0031477760057896376,
+  "vibrissa_root_contacts": 400,
+  "max_vibrissa_root_BU": 0.0010198353556916118,
+  "append_manual_controls": "passed",
+  "limitations": "Aggregate deformation surrogate improves, but one gathered-leap maximum log edge strain increases from 1.606 to 1.970 while its 99th percentile and maximum area strain decrease. This is not exhaustive collision/intersection certification."
+}
