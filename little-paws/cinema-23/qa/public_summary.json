@@ -1,0 +1,21 @@
+{
+  "unchanged_actions": 50,
+  "unchanged_scenes": 19,
+  "unchanged_object_records": 92,
+  "changed_object_records": {
+    "Puppy_Body_Skin": [
+      "groups"
+    ]
+  },
+  "public_source_commit": "21aae86fd1abe347c1805b0831c18627a6b822d9",
+  "verified_public_incremental_source_files": 69,
+  "base_sources": "original C08 source kit",
+  "all_19_scene_midpoint_pose_paw_camera_records_exact": true,
+  "dense_motion_contact_records_exact": true,
+  "stance_sample_pairs": 678,
+  "sole_samples": 936,
+  "p95_support_drift_BU": 0.000108,
+  "minimum_sole_height_BU": 0.000691,
+  "unchanged_library_sha256": "6355953728a7d405eaf5ec85ebe84cea1c30fe38fd5afd53e2e2777d06f3eead",
+  "master_target_mask_coordinate_verified": true
+}

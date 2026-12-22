@@ -1,0 +1,6 @@
+# Little Paws Cinema 23 — integrated reuse
+The original reusable Cinema 22 collection is retained byte-for-byte here. This checkpoint adds a deterministic two-mask transfer routine for integrating the Cinema 21 corrective-smooth and Cinema 22 distal guard-coat changes into compatible animated scenes, without modifying the skin mesh, rig or animation keys. The script validates a hash of all body cage coordinates before accepting the transfer.
+
+For usage, append the original marked Little Paws asset collection and select any of its seven named pose assets. The pose assets are one-frame poses, not motion clips.
+
+Validation: reopened Blender 3.6.23 files, 19 evaluated scene midpoints, 50 unchanged action data records, original scene metadata and 92 other object records exact; the only changed body record is the intended vertex groups. The full movement contact audit retained 678 stance pairs and 936 sole samples exactly; no new contact drift. The source chronology remains under cinema-01 through cinema-22. The editable collection includes 35 rig bones, 12 original native hair systems, and separate face, ear, muzzle, paw and tail details. No proprietary dependencies or claims of exhaustive collision testing.
