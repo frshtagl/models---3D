@@ -1,0 +1,14 @@
+{
+  ".L": {
+    "near_exposed_surface_key_samples": 596,
+    "minimum_clearance_BU": 0.009229911491274834,
+    "inside_exposed_globe_keys": 0,
+    "maximum_intrusion_BU": null
+  },
+  ".R": {
+    "near_exposed_surface_key_samples": 698,
+    "minimum_clearance_BU": 0.024578243494033813,
+    "inside_exposed_globe_keys": 0,
+    "maximum_intrusion_BU": null
+  }
+}

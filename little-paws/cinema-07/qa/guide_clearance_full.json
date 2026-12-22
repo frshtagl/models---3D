@@ -1,0 +1,24 @@
+{
+  "Cinema 07 \u2022 dense short body underfur": {
+    "guide_count": 4700,
+    "nonzero_length": 4700,
+    "min_root_z_BU": 0.6215406060218811,
+    "min_key_z_BU": 0.6004069447517395,
+    "maximum_guide_length_BU": 0.0840005192406499
+  },
+  "Cinema 07 \u2022 fine dorsal paw fleece": {
+    "guide_count": 4000,
+    "nonzero_length": 4000,
+    "min_root_z_BU": 0.08708500117063522,
+    "min_key_z_BU": 0.06472985446453094,
+    "maximum_guide_length_BU": 0.049000261110916085
+  },
+  "Cinema 07 \u2022 short facial underfur": {
+    "guide_count": 2400,
+    "nonzero_length": 2400,
+    "min_root_z_BU": 2.3813512325286865,
+    "min_key_z_BU": 2.353081464767456,
+    "maximum_guide_length_BU": 0.04300063382251054,
+    "min_guide_orbital_clearance_mask": 0.4246093330271101
+  }
+}
