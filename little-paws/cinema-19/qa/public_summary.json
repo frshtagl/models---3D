@@ -1,0 +1,78 @@
+{
+  "asset": {
+    "original_object_records_exact": 93,
+    "original_action_records_exact": 8,
+    "intentional_scene_change": "Studio only: 4:3 setup, 4 new pose cameras and expanded floor",
+    "pose_cameras": {
+      "Attentive stand": {
+        "sampled_vertices": 6667,
+        "actual_projection_padded_bounds": [
+          0.1933140903711319,
+          0.8714514970779419,
+          0.10508479923009872,
+          0.7968348860740662
+        ],
+        "minimum_depth": 13.43415355682373
+      },
+      "Mid stride": {
+        "sampled_vertices": 6667,
+        "actual_projection_padded_bounds": [
+          0.12719345092773438,
+          0.894964873790741,
+          0.19951961934566498,
+          0.7574617266654968
+        ],
+        "minimum_depth": 15.84216594696045
+      },
+      "Playful bound": {
+        "sampled_vertices": 6667,
+        "actual_projection_padded_bounds": [
+          0.18282581865787506,
+          0.8948729038238525,
+          0.11498799920082092,
+          0.8615328073501587
+        ],
+        "minimum_depth": 13.670538902282715
+      },
+      "Curious sniff": {
+        "sampled_vertices": 6667,
+        "actual_projection_padded_bounds": [
+          0.16686950623989105,
+          0.7960697412490845,
+          0.10517841577529907,
+          0.8616006970405579
+        ],
+        "minimum_depth": 12.593379020690918
+      }
+    }
+  },
+  "master": {
+    "byte_identical_to_cinema18": true,
+    "scene_count": 19,
+    "scene_smoke_rendered": 19,
+    "original_actions": 50,
+    "original_rig_bones": 35,
+    "native_grooms": 12,
+    "body_skin_faces": 12372,
+    "nonmanifold_body_edges": 0
+  },
+  "overview_paw_regression": {
+    "identical_to_cinema08_reference": true,
+    "stance_sample_pairs": 678,
+    "sole_samples": 936,
+    "p95_support_drift_BU": 0.000108,
+    "maximum_support_drift_BU": 0.002188,
+    "minimum_sole_height_BU": 0.000691,
+    "raised_swing_samples": 291
+  },
+  "final_render_paw_regression": {
+    "identical_to_same_scene_cinema08_reference": true,
+    "p95_support_drift_BU": 0.00028,
+    "maximum_support_drift_BU": 0.437562,
+    "minimum_sole_height_BU": 0.000691,
+    "raised_swing_samples": 290,
+    "inherited_first_sample_outlier_frame_147": true
+  },
+  "append_and_manual_controls": "passed",
+  "limitations": "Studio framing uses sampled surface vertices plus a 0.23 BU coat proxy, not exhaustive child-fur visibility. Diagnostic stills are not animation renders. Original reusable motion poses remain stylized and should be made more expressive in the next pass."
+}
