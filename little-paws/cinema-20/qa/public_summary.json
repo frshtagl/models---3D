@@ -1,0 +1,68 @@
+{
+  "original_dog_objects_exact": 93,
+  "old_action_records_exact": 8,
+  "new_editable_pose_actions": 3,
+  "total_editable_poses": 7,
+  "private_master_byte_identical": true,
+  "new_studio_cameras": 3,
+  "action_geometry": {
+    "Trot diagonal reach": {
+      "p99_log_edge_strain": 0.5446484275184817,
+      "max_log_edge_strain": 2.231038715506888,
+      "edge_ratio_p01": 0.6928274942283097,
+      "edge_ratio_p99": 1.503192966522462,
+      "body_min_z": 0.029083261266350746,
+      "paw_minimum_spacing": 1.0346285014525929,
+      "bone_length_max_error": 2.1218839141301515e-07,
+      "paw_sole_heights_BU": {
+        "F.L": 0.0006960483151488006,
+        "F.R": 0.19720908999443054,
+        "H.L": 0.11228370666503906,
+        "H.R": 0.000696044706273824
+      }
+    },
+    "Gallop extended suspension": {
+      "p99_log_edge_strain": 0.49589590174783005,
+      "max_log_edge_strain": 1.4318143030045019,
+      "edge_ratio_p01": 0.7834825621748588,
+      "edge_ratio_p99": 1.604200584039046,
+      "body_min_z": 0.4573543071746826,
+      "paw_minimum_spacing": 0.8969950914562271,
+      "bone_length_max_error": 3.4895137015489297e-06,
+      "paw_sole_heights_BU": {
+        "F.L": 0.751232922077179,
+        "F.R": 0.6044106483459473,
+        "H.L": 0.5653610229492188,
+        "H.R": 0.40963882207870483
+      }
+    },
+    "Gathered leap": {
+      "p99_log_edge_strain": 0.692073077544392,
+      "max_log_edge_strain": 1.6057049808915336,
+      "edge_ratio_p01": 0.5541218076583008,
+      "edge_ratio_p99": 1.717119828920948,
+      "body_min_z": 1.518275499343872,
+      "paw_minimum_spacing": 0.9020670635872053,
+      "bone_length_max_error": 6.137755637070086e-07,
+      "paw_sole_heights_BU": {
+        "F.L": 1.7111093997955322,
+        "F.R": 1.585531234741211,
+        "H.L": 1.6062839031219482,
+        "H.R": 1.4705599546432495
+      }
+    }
+  },
+  "eye_pose_expression_cases": 24,
+  "sampled_eye_guide_intrusions": 0,
+  "ear_side_pose_morph_cases": 42,
+  "ear_max_root_separation_BU": 0.0010883318027481437,
+  "tail_pose_cases": 8,
+  "tail_max_root_separation_BU": 0.0031477760057896376,
+  "vibrissa_pose_expression_cases": 40,
+  "vibrissa_root_contacts": 400,
+  "max_vibrissa_root_BU": 0.0010198353556916118,
+  "sampled_shaft_centerline_intrusions": 0,
+  "append_pose_max_error": 4.967956490631309e-09,
+  "manual_controls": "passed",
+  "limitations": "Static poses, not new animation. Edge-strain surrogate shows localized compression/folds in the stronger bent limb poses, so next targeted corrective pass may improve the silhouette. Sampled geometry checks do not certify every hair or triangle intersection."
+}
