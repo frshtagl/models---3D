@@ -1,0 +1,17 @@
+{
+  "exact_original_actions": 19,
+  "exact_original_scenes": 2,
+  "object_inventory_exact": 93,
+  "neutral_pad_inside_fraction_before": 0.1629403409090909,
+  "neutral_pad_inside_fraction_after": 0.45311079545454547,
+  "pad_mesh_count": 20,
+  "sampled_motion_contact_records_exact": true,
+  "minimum_body_cage_above_floor_BU": 0.0059992363676428795,
+  "sampled_parent_eye_intrusions": 0,
+  "eye_expression_cases": 24,
+  "whisker_root_max_BU": 0.0010206436272710562,
+  "sampled_whisker_shaft_intrusions": 0,
+  "whisker_expression_cases": 40,
+  "compact_file_raw_hash": "03c6cc1c180b182d31544e5b402556249c91da24f09c50d537e22fe9bca8e379",
+  "master_unchanged": true
+}
