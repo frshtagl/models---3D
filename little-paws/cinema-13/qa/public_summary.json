@@ -1,0 +1,43 @@
+{
+  "new_fibers": 1680,
+  "new_vertices": 67200,
+  "new_faces": 58800,
+  "asset_cases": 5,
+  "master_cases": 12,
+  "max_root_distance_BU": 0.0031477760057896376,
+  "append": {
+    "poses": {
+      "LP Pose | Playful bound": {
+        "root_max_BU": 0.0031477760057896376
+      },
+      "LP Pose | Mid stride": {
+        "root_max_BU": 0.0025426277425140142
+      },
+      "LP Pose | Curious sniff": {
+        "root_max_BU": 0.0019192870240658522
+      },
+      "LP Pose | Attentive stand": {
+        "root_max_BU": 0.002236937405541539
+      }
+    },
+    "native_grooms": 12,
+    "objects": 89,
+    "bones": 35,
+    "body_joint_modifier_preserved": true
+  },
+  "asset_preservation": {
+    "original_actions": 8,
+    "scenes_preserved": 2,
+    "old_objects": 88,
+    "new_objects": 89,
+    "changed_records": {
+      "Cinema 06 \u2022 distal tail tip fur": [
+        "hidden"
+      ],
+      "Tail skin": [
+        "groups"
+      ]
+    }
+  },
+  "changed_distal_length_vertices": 308
+}
