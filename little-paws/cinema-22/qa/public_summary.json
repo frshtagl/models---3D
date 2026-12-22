@@ -1,0 +1,18 @@
+{
+  "changed_vertices": 3874,
+  "mean_length_weight_reduction": 0.23604070038264227,
+  "target_height_BU": [
+    0.19074,
+    1.64923
+  ],
+  "other_body_vertex_groups_unchanged": 29,
+  "maximum_cage_coordinate_delta_across_seven_poses_BU": 0,
+  "pose_geometry_exact": true,
+  "validated_parent_guides_per_case": 7700,
+  "validated_pose_cases": 8,
+  "new_sampled_pad_intrusions": 0,
+  "inherited_sampled_pad_intersections_per_case": 2,
+  "stored_parent_guide_coordinates_unchanged": true,
+  "matched_child_hair_render": "shorter distal leg silhouette, intact paw fleece",
+  "append": "pass; 35 bones, 12 native grooms, seven original pose assets"
+}
