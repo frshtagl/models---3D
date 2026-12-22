@@ -144,9 +144,24 @@ for ear in ears:report[ear.name]=build(ear,ear.name[-2:])
 for o in ears:
  for k,v in oldkeys[o.name].items():o.data.shape_keys.key_blocks[k].value=v
 rig.data.pose_position=oldpose;scene.frame_set(oldframe);bpy.context.view_layer.update()
+# The reusable library must behave like an unkeyed asset. Old facial Action
+# datablocks from the original animation were still assigned and could
+# overwrite manually adjusted shapes during F12 rendering. Preserve these
+# actions as reusable fake-user datablocks, but detach only from the
+# standalone library. Never touch the nineteen-scene animated master.
+if len(bpy.data.scenes)==2:
+ for obj in ears+[bpy.data.objects['Upper eyelid • Blink key '+z] for z in ('.L','.R')]:
+  keys=obj.data.shape_keys;ad=keys.animation_data
+  if ad and ad.action:
+   ad.action.use_fake_user=True
+   ad.action=None
+   for k in keys.key_blocks:
+    if k.name!='Basis':k.value=0
+ bpy.context.view_layer.update()
+
 # Keep neutral default in the reusable file; all existing armature and shape-key actions untouched.
 if 'CINEMA 08 | START HERE' in bpy.data.texts:
- bpy.data.texts['CINEMA 08 | START HERE'].write('\nCINEMA 10: fine front-rim fur on each ear follows the original pinna surface and its Flop_Tip/Rim_Flutter morphs. Two named mesh-fiber emitters remain separate.\n')
+ bpy.data.texts['CINEMA 08 | START HERE'].write('\nCINEMA 10: fine front-rim fur on each ear follows the original pinna surface and its Flop_Tip/Rim_Flutter morphs. Two named mesh-fiber emitters remain separate. Standalone ear and lid actions are retained as fake users but unlinked, so manually set sliders survive rendering.\n')
 Path('qa').mkdir(exist_ok=True);Path('qa/ear_rim_build.json').write_text(json.dumps(report,indent=2))
 bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(Path(sys.argv[-1]).resolve()),compress=True)
