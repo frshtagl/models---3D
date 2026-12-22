@@ -1,0 +1,18 @@
+{
+  "geometry_and_action_records_exact": true,
+  "asset_objects": 89,
+  "native_grooms": 12,
+  "master_scenes": 19,
+  "master_actions": 50,
+  "facial_guide_key_samples_per_expression": 35000,
+  "tested_expressions": 3,
+  "max_coordinate_delta_BU": 9.5367431640625e-07,
+  "existing_exposed_globe_key_intrusions": {
+    ".L": 5,
+    ".R": 1
+  },
+  "new_intrusions": 0,
+  "fresh_append": "passed",
+  "manual_morph_controls": "passed",
+  "change_scope": "One original cranium surface shader only; procedural color and normal detail, no displacement."
+}
