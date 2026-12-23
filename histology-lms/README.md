@@ -1,6 +1,6 @@
 # HistoLab · Thyroid
 A responsive, Apple-inspired histology LMS prototype. No dependencies. Node 22+.
-Includes lesson, three actual H&E micrographs, zoom/pan/landmarks, external Histology Guide MH 151, three interactive maps, 34 source-linked MCQs (all with option-by-option rationales, selectable topic sets and missed-question retries), eighteen spaced-recall cards, dark/light modes, and a Gemini-ready tutor. Learning progress is browser-local. This is not a multi-user gradebook, clinical diagnostic tool, or calibrated microscope.
+Includes lesson, three actual H&E micrographs, zoom/pan/landmarks (including keyboard navigation), external Histology Guide MH 151, three interactive maps, 40 source-linked MCQs (all with option-by-option rationales, selectable topic sets and missed-question retries), twenty-one spaced-recall cards, dark/light modes, and a Gemini-ready tutor. Learning progress is browser-local. This is not a multi-user gradebook, clinical diagnostic tool, or calibrated microscope.
 
 ## Run
 ```sh
@@ -20,6 +20,7 @@ Open http://127.0.0.1:8787. For Gemini, create a key on your own Google AI Studi
 - [WHO thyroid tumor classification 2022 update](https://pmc.ncbi.nlm.nih.gov/articles/PMC9633223/) and [thyroid FNA, Endotext](https://www.ncbi.nlm.nih.gov/books/NBK285544/)
 - [WebPath endocrine pathology](https://webpath.med.utah.edu/ENDOHTML/ENDOIDX.html) (linked examples; no external pathology images copied)
 - [Educational Case: developmental neck masses](https://pmc.ncbi.nlm.nih.gov/articles/PMC6876162/)
+- [Endotext: thyroid microanatomy](https://www.ncbi.nlm.nih.gov/books/NBK285554/), [The Spectrum of Endocrine Pathology](https://pmc.ncbi.nlm.nih.gov/articles/PMC10024030/), and [thyroid immunohistochemistry](https://pmc.ncbi.nlm.nih.gov/articles/PMC10266214/)
 - [Gemini API](https://ai.google.dev/gemini-api/docs/text-generation)
 - Real H&E images: Berkshire Community College Bioscience Image Library, CC0 1.0. Resized, not otherwise modified. Source pages linked inside the app.
   - https://commons.wikimedia.org/wiki/File:Follicular_Arrangement_of_the_Human_Thyroid_Gland_(46560660225).jpg

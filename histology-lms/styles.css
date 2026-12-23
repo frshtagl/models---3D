@@ -30,3 +30,10 @@
 .quiz-sets .quiz-set{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
 .quiz-set .section{margin-top:9px;margin-bottom:0}.quiz-set p{flex:1;margin:0}.quiz-set button{margin-top:7px;text-align:left}
 .mistake{padding:18px 0;border-bottom:1px solid var(--line)}.mistake:last-child{border-bottom:0}.right-answer{color:var(--good);font-weight:650}
+
+.viewport:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.slide-hint{font-size:12px;margin:10px 0 0}
+.source-panel summary{cursor:pointer;font-weight:650;color:var(--accent)}
+.source-panel .source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;margin-top:15px}
+.source-panel a{overflow-wrap:anywhere}
+@media(max-width:680px){.source-panel .source-list{grid-template-columns:1fr}.slide-hint{font-size:13px}.quiz-set button{max-width:100%;overflow-wrap:anywhere}}

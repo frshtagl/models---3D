@@ -15,7 +15,11 @@ export const sources=[
  ['ccells','University of Utah WebPath · C-cell immunostain','https://webpath.med.utah.edu/ENDOHTML/ENDO104.html'],
  ['goiter','University of Utah WebPath · Nodular goiter','https://webpath.med.utah.edu/ENDOHTML/ENDO098.html'],
  ['parathyroid','University of Utah WebPath · Normal parathyroid','https://webpath.med.utah.edu/ENDOHTML/ENDO031.html'],
- ['cyst','Educational Case: developmental neck masses','https://pmc.ncbi.nlm.nih.gov/articles/PMC6876162/']
+ ['cyst','Educational Case: developmental neck masses','https://pmc.ncbi.nlm.nih.gov/articles/PMC6876162/'],
+ ['microanatomy','Endotext · Thyroid microanatomy and physiology','https://www.ncbi.nlm.nih.gov/books/NBK285554/'],
+ ['spectrum','The Spectrum of Endocrine Pathology · Thyroid','https://pmc.ncbi.nlm.nih.gov/articles/PMC10024030/'],
+ ['ihc','Thyroid neoplasms · Immunohistochemistry','https://pmc.ncbi.nlm.nih.gov/articles/PMC10266214/'],
+ ['para-lab','Indiana University · Parathyroid teaching atlas','https://vmicro.iusm.iu.edu/hs_vm/ppt/endocrine_students.pdf#page=16']
 ];
 export const slides=[
  {id:'low',title:'Follicular architecture',mag:'40× source magnification',file:'assets/low.jpg',ref:'46560660225',desc:'Survey the gland: numerous rounded and irregular follicular profiles with eosinophilic luminal colloid.',spots:[[56,60,'Colloid','Homogeneous eosinophilic content within the follicle.']]},
@@ -109,9 +113,17 @@ questions.push(
  ['t33','A midline developmental neck cyst has an epithelial lining and thyroid follicles in its wall. Which lesion does this finding support?',['Lymphangioma','Sebaceous cyst','Thyroglossal duct cyst','Normal parathyroid'],2,'A thyroglossal duct remnant may form an epithelial-lined cyst associated with ectopic follicles in the wall; absence of follicles does not exclude it.','cyst',['Lymphatic spaces do not characteristically contain thyroid follicles in the wall.','A cutaneous cyst has a different developmental origin and wall structure.','Correct: the residual tract can contain thyroid follicular tissue.','Parathyroid lacks typical colloid-containing thyroid follicles.']],
  ['t34','Which coupling of iodinated tyrosine residues within thyroglobulin forms T4?',['MIT + MIT','Unmodified tyrosine + MIT','Calcitonin + DIT','DIT + DIT'],3,'Two diiodotyrosyl residues couple during T4 synthesis; MIT denotes monoiodotyrosyl and DIT denotes diiodotyrosyl residue.','endotext',['Two MIT residues do not supply four iodine atoms.','The described combination does not provide four iodine atoms.','Calcitonin is a separate peptide hormone, not a thyroglobulin coupling residue.','Correct: DIT plus DIT produces the tetraiodinated hormone.']]
 );
+questions.push(
+ ['t35','Which epithelial specialization near the apical border helps keep the follicular lumen sealed?',['Gap junction','Tight junction (zonula occludens)','Hemidesmosome','Focal adhesion to capillary endothelium'],1,'Apicolateral tight junctions restrict paracellular leakage and help maintain the distinction between apical and basal cell surfaces.','microanatomy',['Gap junctions permit intercellular communication rather than forming the luminal seal.','Correct: the occluding belt helps maintain a separate colloid compartment.','Hemidesmosomes mediate attachment to a basal extracellular substrate.','Follicular junctions, not an endothelial attachment, preserve the luminal barrier.']],
+ ['t36','What surface specialization of follicular cells faces colloid and supports exchange with the lumen?',['Motile cilia extending toward the blood','A keratinized apical plate','Apical microvilli','Basal striations of a salivary duct'],2,'Thyrocytes possess apical microvilli at the colloid interface, increasing contact with the luminal material.','spectrum',['The characteristic thyroid specialization is not a motile ciliary brush.','The follicular epithelium is not keratinized.','Correct: apical microvilli border the colloid.','Basal striations are associated with other transporting epithelia, not this luminal surface.']],
+ ['t37','Which intracellular pathway prepares newly synthesized thyroglobulin for apical secretion?',['Rough endoplasmic reticulum followed by Golgi apparatus','Nuclear pore followed directly by lysosome','Peroxisome followed by centriole','Mitochondrial matrix followed by nucleolus'],0,'As a secretory glycoprotein, thyroglobulin enters the rough ER and undergoes maturation and sorting through the Golgi apparatus.','endotext',['Correct: the secretory pathway includes rough ER and Golgi processing.','A lysosome processes retrieved material, not the normal biosynthetic route for newly made Tg.','Peroxisomes and centrioles do not compose that secretory pathway.','Mitochondrial and nucleolar operations do not deliver the glycoprotein to colloid.']],
+ ['t38','What capillary architecture facilitates exchange between thyroid follicles and circulation?',['Continuous epithelium with a keratin seal','A lymphatic-only circulation','Avascular interfollicular septa','Fenestrated capillary endothelium'],3,'The close follicular vascular bed has permeable, fenestrated capillary walls that facilitate exchange.','microanatomy',['Keratin is not a feature of vascular endothelium.','Lymphatics do not replace endocrine blood delivery.','The thyroid has a rich capillary network.','Correct: endothelial fenestrations facilitate passage of substances.']],
+ ['t39','A pathologist is assessing whether an epithelial lesion is of thyroid follicular lineage. Which immunostain in an appropriate panel supports that origin?',['Calcitonin alone','Thyroglobulin','Insulin','Desmin'],1,'Thyroglobulin staining within lesional cells supports follicular differentiation; interpretation uses morphology and an appropriate panel, since some tumors lose expression.','ihc',['Calcitonin instead supports thyroid C-cell differentiation.','Correct: thyroglobulin is a key follicular lineage marker.','Insulin is associated with pancreatic beta cells.','Desmin is a muscle-associated intermediate filament marker.']],
+ ['t40','Which cells of the parathyroid are typically larger, with granular eosinophilic cytoplasm rich in mitochondria?',['Oxyphil cells','Thyroid follicular cells lining colloid','Thyroid parafollicular cells','Mast cells of interfollicular stroma'],0,'Parathyroid oxyphil cells have conspicuously granular cytoplasm and abundant mitochondria; the classic chief-cell population is generally smaller.','para-lab',['Correct: mitochondrial richness is a characteristic of oxyphil cells.','Thyroid follicles belong to a different tissue architecture.','C cells are a thyroid endocrine population, distinct from parathyroid oxyphils.','Mast cells are stromal immune cells, not the described parathyroid population.']]
+);
 // Disjoint topic assignments; IDs remain stable across releases.
-const structuralIDs=new Set(['t01','t02','t03','t04','t05','t06','t07','t09','t10','t15','t27','t30','t31','t32']);
-const functionalIDs=new Set(['t08','t11','t12','t13','t14','t16','t17','t18','t34']);
+const structuralIDs=new Set(['t01','t02','t03','t04','t05','t06','t07','t09','t10','t15','t27','t30','t31','t32','t35','t36','t38','t40']);
+const functionalIDs=new Set(['t08','t11','t12','t13','t14','t16','t17','t18','t34','t37']);
 export const questionSets=[
  {id:'all',title:'Full question bank',desc:'A complete review of all thyroid topics.',questions},
  {id:'structure',title:'Normal structure & identification',desc:'Architecture, stains, cells and differentiation from parathyroid.',questions:questions.filter(q=>structuralIDs.has(q[0]))},
@@ -136,5 +148,8 @@ export const recall=[
  ['Which immunohistochemical stain identifies parafollicular cells?','Calcitonin immunohistochemistry.'],
  ['Which stain demonstrates amyloid?','Congo red.'],
  ['What may be present in the wall of a thyroglossal duct cyst?','Thyroid follicles containing colloid.'],
- ['Which coupling of residues gives T4?','DIT + DIT within thyroglobulin.']
+ ['Which coupling of residues gives T4?','DIT + DIT within thyroglobulin.'],
+ ['Which junction helps seal the follicular lumen?','Apicolateral tight junctions.'],
+ ['What is the typical capillary endothelium around follicles?','Fenestrated endothelium for endocrine exchange.'],
+ ['Which stain in a panel supports follicular thyroid lineage?','Thyroglobulin immunohistochemistry, interpreted in context.']
 ];
