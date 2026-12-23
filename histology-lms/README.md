@@ -1,0 +1,24 @@
+# HistoLab · Thyroid
+A responsive, Apple-inspired histology LMS prototype. No dependencies. Node 22+.
+Includes lesson, three actual H&E micrographs, zoom/pan/landmarks, external Histology Guide MH 151, concept map, 10 source-linked MCQs, six spaced-recall cards, dark/light modes, and a Gemini-ready tutor. Learning progress is browser-local. This is not a multi-user gradebook, clinical diagnostic tool, or calibrated microscope.
+
+## Run
+```sh
+npm run build
+npm test
+npm start
+```
+Open http://127.0.0.1:8787. For Gemini, create a key on your own Google AI Studio account (https://aistudio.google.com/app/apikey) and configure **server-side** GEMINI_API_KEY as an environment variable in a private runtime. A local environment file may be loaded with `node --env-file=.env server.mjs`; never commit it or distribute it. The optional GEMINI_MODEL override selects an available text model. Provider limits, charges and processing terms apply. With no key, the app offers a clearly labeled curated helper; no API calls occur. The end-to-end live key test requires an owner-supplied secret. Only run the key-enabled service on loopback or with a private/authenticated deployment, not a public server. Per-instance rate limiting is not a global billing control.
+
+## Scientific and image sources
+- [Histology Guide, MH 151](https://histologyguide.com/slideview/MH-151-thyroid/13-slide-1.html)
+- [University of Leeds](https://histology.leeds.ac.uk/home/glandular/thyroid/)
+- [Duke University](https://histology.oit.duke.edu/NormalBody/Endocrine/Endocrine.html)
+- [Indiana University](https://vmicro.iusm.iu.edu/hs_vm/docs/lab13_4.htm)
+- [Gemini API](https://ai.google.dev/gemini-api/docs/text-generation)
+- Real H&E images: Berkshire Community College Bioscience Image Library, CC0 1.0. Resized, not otherwise modified. Source pages linked inside the app.
+  - https://commons.wikimedia.org/wiki/File:Follicular_Arrangement_of_the_Human_Thyroid_Gland_(46560660225).jpg
+  - https://commons.wikimedia.org/wiki/File:Follicular_Arrangement_of_the_Human_Thyroid_Gland_(47435785522).jpg
+  - https://commons.wikimedia.org/wiki/File:Scalloped_Colloid_in_Follicles_of_the_Human_Thyroid_Gland_(47435785862).jpg
+
+The original-image magnifications are not calibrated display magnifications. C cells are not labeled as definitively identifiable in routine H&E. Abnormal functional activity is a teaching correlation, not diagnosis.
