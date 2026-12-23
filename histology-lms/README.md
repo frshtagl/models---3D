@@ -1,6 +1,6 @@
 # HistoLab · Thyroid
 A responsive, Apple-inspired histology LMS prototype. No dependencies. Node 22+.
-Includes lesson, three actual H&E micrographs, zoom/pan/landmarks, external Histology Guide MH 151, concept map, 10 source-linked MCQs, six spaced-recall cards, dark/light modes, and a Gemini-ready tutor. Learning progress is browser-local. This is not a multi-user gradebook, clinical diagnostic tool, or calibrated microscope.
+Includes lesson, three actual H&E micrographs, zoom/pan/landmarks, external Histology Guide MH 151, two interactive maps, 18 source-linked MCQs (eight with option-by-option rationales), ten spaced-recall cards, dark/light modes, and a Gemini-ready tutor. Learning progress is browser-local. This is not a multi-user gradebook, clinical diagnostic tool, or calibrated microscope.
 
 ## Run
 ```sh
@@ -15,6 +15,7 @@ Open http://127.0.0.1:8787. For Gemini, create a key on your own Google AI Studi
 - [University of Leeds](https://histology.leeds.ac.uk/home/glandular/thyroid/)
 - [Duke University](https://histology.oit.duke.edu/NormalBody/Endocrine/Endocrine.html)
 - [Indiana University](https://vmicro.iusm.iu.edu/hs_vm/docs/lab13_4.htm)
+- [Endotext: Thyroid hormone synthesis and secretion](https://www.ncbi.nlm.nih.gov/books/NBK285550/)
 - [Gemini API](https://ai.google.dev/gemini-api/docs/text-generation)
 - Real H&E images: Berkshire Community College Bioscience Image Library, CC0 1.0. Resized, not otherwise modified. Source pages linked inside the app.
   - https://commons.wikimedia.org/wiki/File:Follicular_Arrangement_of_the_Human_Thyroid_Gland_(46560660225).jpg
