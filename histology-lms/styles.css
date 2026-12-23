@@ -37,3 +37,13 @@
 .source-panel .source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;margin-top:15px}
 .source-panel a{overflow-wrap:anywhere}
 @media(max-width:680px){.source-panel .source-list{grid-template-columns:1fr}.slide-hint{font-size:13px}.quiz-set button{max-width:100%;overflow-wrap:anywhere}}
+
+/* Keep every destination visible on narrow phones; no hidden horizontal tabs. */
+@media(max-width:680px){
+  html{scroll-padding-top:152px}
+  nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;overflow:visible;white-space:normal}
+  nav a{min-height:44px;padding:5px 3px;justify-content:center;text-align:center;font-size:13px;gap:4px;line-height:1.2}
+  nav a:hover{text-decoration:none}
+}
+@media(max-width:360px){nav a span[aria-hidden]{display:none}}
+@media(max-width:360px){#theme{white-space:nowrap;font-size:12px;padding:6px 9px;min-height:44px}}
