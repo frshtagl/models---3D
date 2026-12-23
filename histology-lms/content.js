@@ -3,7 +3,15 @@ export const sources=[
  ['leeds','University of Leeds · Thyroid','https://histology.leeds.ac.uk/home/glandular/thyroid/'],
  ['duke','Duke University · Endocrine histology','https://histology.oit.duke.edu/NormalBody/Endocrine/Endocrine.html'],
  ['indiana','Indiana University · Endocrine lab','https://vmicro.iusm.iu.edu/hs_vm/docs/lab13_4.htm'],
- ['endotext','Endotext · Thyroid hormone synthesis and secretion','https://www.ncbi.nlm.nih.gov/books/NBK285550/']
+ ['endotext','Endotext · Thyroid hormone synthesis and secretion','https://www.ncbi.nlm.nih.gov/books/NBK285550/'],
+ ['graves','Endotext · Graves disease, pathology','https://www.ncbi.nlm.nih.gov/books/NBK285567/'],
+ ['hashimoto','Endotext · Hashimoto thyroiditis, pathology','https://www.ncbi.nlm.nih.gov/books/NBK285557/'],
+ ['subacute','Endotext · Subacute thyroiditis','https://www.ncbi.nlm.nih.gov/books/NBK285553/'],
+ ['papillary','University of Utah WebPath · Papillary thyroid carcinoma','https://webpath.med.utah.edu/ENDOHTML/ENDO027.html'],
+ ['who','WHO 2022 thyroid tumor classification update','https://pmc.ncbi.nlm.nih.gov/articles/PMC9633223/'],
+ ['fna','Endotext · Thyroid fine-needle aspiration','https://www.ncbi.nlm.nih.gov/books/NBK285544/'],
+ ['medullary','University of Utah WebPath · Medullary thyroid carcinoma','https://webpath.med.utah.edu/ENDOHTML/ENDO028.html'],
+ ['amyloid','University of Utah WebPath · Congo-red stain','https://webpath.med.utah.edu/ENDOHTML/ENDO029.html']
 ];
 export const slides=[
  {id:'low',title:'Follicular architecture',mag:'40× source magnification',file:'assets/low.jpg',ref:'46560660225',desc:'Survey the gland: numerous rounded and irregular follicular profiles with eosinophilic luminal colloid.',spots:[[56,60,'Colloid','Homogeneous eosinophilic content within the follicle.']]},
@@ -29,9 +37,19 @@ export const synthesis=[
  ['retrieval','Endocytosis and processing','At the apical surface, follicular cells retrieve thyroglobulin; lysosomal digestion liberates thyroid hormone.','endotext'],
  ['release','Endocrine release','Free T3 and T4 leave the follicular cell toward blood. Pituitary TSH regulates the synthesis and release pathway.','endotext']
 ];
+export const clinic=[
+ ['hyperplasia','Graves disease','Diffuse stimulation leads to epithelial hyperplasia, crowded taller cells and inward epithelial folds with active colloid resorption. This constellation is interpreted with clinical and biochemical findings.','graves'],
+ ['lymphoid','Hashimoto thyroiditis','Chronic inflammation can replace much of the follicular tissue; lymphoid aggregates with germinal centers and granular eosinophilic (oncocytic) follicular cells are characteristic.','hashimoto'],
+ ['granuloma','Subacute thyroiditis','Damaged follicles and extravasated colloid may elicit a granulomatous reaction, including multinucleated giant cells. A painful thyroid is a common clinical clue.','subacute'],
+ ['papillary','Papillary carcinoma','Learn the characteristic nuclear morphology and the possible laminated calcific psammoma bodies; architectural and other criteria are required for diagnosis.','who'],
+ ['invasion','Follicular carcinoma','A follicular-patterned lesion needs careful assessment of its tumor capsule and vascular interface. A sample of dispersed cells alone does not establish invasion.','who'],
+ ['medullary','Medullary carcinoma','A C-cell-derived neuroendocrine tumor; calcitonin immunoreactivity and sometimes amyloid in the stroma connect this lesion with the parafollicular lineage.','medullary'],
+ ['limits','Diagnostic safeguards','Normal and reactive thyroid can show overlapping features. Histology must be interpreted with sampling, clinical findings, appropriate laboratory tests and, when indicated, immunostains.','fna']
+];
 export const maps=[
  {id:'architecture',title:'Microscopic architecture',center:'THYROID FOLLICLE',summary:'Identify the components and connect every tissue region to its function.',nodes:concepts,flow:false},
- {id:'synthesis',title:'Hormone synthesis & polarity',center:'BLOOD → FOLLICLE → BLOOD',summary:'Follow how a polarized follicular cell uses two surfaces and an extracellular reservoir.',nodes:synthesis,flow:true}
+ {id:'synthesis',title:'Hormone synthesis & polarity',center:'BLOOD → FOLLICLE → BLOOD',summary:'Follow how a polarized follicular cell uses two surfaces and an extracellular reservoir.',nodes:synthesis,flow:true},
+ {id:'clinical',title:'Clinical histology patterns',center:'MORPHOLOGY → CORRELATION',summary:'Compare tissue patterns and recognize where morphology is not sufficient for diagnosis. These are study descriptions, not diagnoses of the normal slide images.',nodes:clinic,flow:false}
 ];
 export const questions=[
  ['t01','What is the characteristic architectural unit of normal thyroid?',['Acinus with an excretory duct','Colloid-filled follicle','Islet of endocrine cells','Solid cords without lumina'],1,'Follicles with a single epithelial lining and colloid-filled lumen distinguish thyroid.','leeds'],
@@ -53,6 +71,30 @@ export const questions=[
  ['t17','What pituitary hormone directly regulates thyroid follicular synthesis and secretion?',['ACTH','Growth hormone','TSH','Prolactin'],2,'Thyrotropin (TSH) coordinates many steps of thyroid hormone formation and secretion.','endotext',['ACTH primarily regulates the adrenal cortex.','Growth hormone is not the principal direct thyroid regulator.','Correct: TSH stimulates thyroid follicular activity.','Prolactin is chiefly associated with milk production.']],
  ['t18','Which change normally stimulates calcitonin release from C cells?',['Lowered blood oxygen','Rise in circulating calcium','Increased colloid viscosity alone','A drop in circulating calcium'],1,'Calcitonin secretion responds to increased circulating calcium.','leeds',['Oxygen is not the principal regulatory signal specified here.','Correct: calcium elevation stimulates C-cell secretion.','Colloid is a follicular storage compartment, not the main calcitonin signal.','Decreased calcium is instead a major stimulus for PTH secretion.']]
 ];
+// Original bank explanations: each option is explicitly addressed in the UI.
+const basicRationales=[
+ ['An exocrine acinus delivers secretion through a duct; thyroid is endocrine.','Correct: colloid-containing follicles are the characteristic thyroid units.','Islets typify endocrine pancreas.','Solid endocrine cords are not the distinctive thyroid pattern.'],
+ ['Collagen is a connective tissue protein.','Albumin circulates in plasma.','Correct: thyroglobulin is the characteristic colloid protein.','Calcitonin is secreted by C cells, not the major colloid protein.'],
+ ['Correct: thyrocytes synthesize the iodinated thyroid hormones.','C cells have a different product, calcitonin.','Endothelium lines the vascular supply.','Fibroblasts contribute to stromal tissue.'],
+ ['Thyroxine is a follicular cell product.','Parathyroid chief cells release PTH.','TSH comes from anterior pituitary thyrotrophs.','Correct: parafollicular cells synthesize calcitonin.'],
+ ['Many protective epithelia are stratified, but the follicular lining is usually one layer.','Correct: a simple cuboidal lining is typical.','Transitional epithelium is characteristic of the urinary tract.','Ciliated pseudostratified epithelium is not the usual follicular lining.'],
+ ['The C-cell nucleus does not constitute the storage reservoir.','Hormone enters circulation after processing; the storage pool is not vascular.','Correct: colloid is extracellular material inside the follicle.','The capsule provides structural support.'],
+ ['This is a hallmark of thyroid rather than parathyroid.','Lumen-containing follicles point toward thyroid.','Scalloping is a thyroid colloid feature.','Correct: parathyroid cells do not form the typical colloid-filled thyroid follicles.'],
+ ['The finding may occur in active tissue; diagnosis needs more evidence.','Correct: a scalloped margin can indicate resorptive activity.','Colloid shape cannot identify individual C cells.','An irregular colloid edge alone cannot establish malignancy.'],
+ ['Correct: nearby capillaries allow endocrine products to enter circulation.','A multilayered lining is not characteristic.','Thyroid secretion reaches blood without ducts.','A keratinized surface is not a feature of normal thyroid follicles.'],
+ ['C cells do not form the colloid-facing surface in the usual arrangement.','Routine H&E colors are not uniquely specific for a C-cell identity.','Correct: additional staining may be needed for confident cell identification.','Thyroglobulin is synthesized by the follicular lining.']
+];
+basicRationales.forEach((r,i)=>{questions[i][6]=r});
+questions.push(
+ ['t19','Which combination is most characteristic of the hyperfunctioning thyroid in Graves disease?',['Widespread loss of follicles with dense fibrosis alone','Tall crowded follicular epithelium with papillary infoldings and scalloped colloid','Congo-red-positive deposits surrounding C-cell nests','Granulomas centered on disrupted follicles'],1,'Diffuse follicular stimulation drives epithelial hyperplasia and increased resorptive activity.','graves',['Fibrosis and follicular loss suggest destructive rather than stimulatory pathology.','Correct: these are characteristic active follicular changes.','Stromal amyloid with C-cell tumor nests suggests medullary carcinoma.','Granulomatous injury is more typical of subacute thyroiditis.']],
+ ['t20','A thyroid section contains abundant lymphoid germinal centers and follicular cells with granular pink cytoplasm. Which pattern is most likely?',['Hashimoto thyroiditis','Normal inactive thyroid','Subacute granulomatous thyroiditis','Medullary thyroid carcinoma'],0,'Chronic autoimmune injury with oncocytic follicular cells and lymphoid organization is characteristic.','hashimoto',['Correct: lymphoid inflammation with oncocytic change is typical.','Normal resting architecture does not show prominent destructive lymphoid inflammation.','Giant-cell granulomas are the classic contrasting pattern.','Medullary carcinoma is a C-cell neoplasm, not the typical chronic lymphoid injury.']],
+ ['t21','Why do oncocytic (Hürthle) follicular cells have dense granular eosinophilic cytoplasm?',['They accumulate luminal thyroglobulin in their nuclei','Their nuclei contain large amounts of amyloid','They have an increased complement of mitochondria','They are packed with erythrocytes'],2,'The abundant mitochondria account for the granular eosinophilic cytoplasm.','hashimoto',['Thyroglobulin is mainly the secreted storage protein, not a nuclear inclusion.','Amyloid is extracellular, not the explanation for oncocytic cytoplasm.','Correct: oncocytic cells have abundant mitochondria.','Red cells do not explain this epithelial morphology.']],
+ ['t22','A painful-thyroid teaching case has injured follicles surrounded by epithelioid histiocytes and multinucleated giant cells. The best fit is:',['Graves disease','Papillary thyroid carcinoma','Normal thyroid','Subacute granulomatous thyroiditis'],3,'De Quervain thyroiditis is associated with follicular disruption and a granulomatous response.','subacute',['Graves usually produces stimulatory hyperplasia.','Papillary carcinoma is recognized by tumor architecture and characteristic nuclear changes.','Granulomatous destruction is abnormal.','Correct: the described pattern fits subacute granulomatous thyroiditis.']],
+ ['t23','Which nuclear constellation is classically associated with papillary thyroid carcinoma?',['Pale chromatin, grooves and intranuclear cytoplasmic pseudoinclusions','Uniform tiny dark nuclei without irregularity','Anucleate squamous flakes only','Multinucleated foreign-body giant cells only'],0,'PTC-like nuclear changes are important, but diagnosis requires the relevant architectural and other criteria.','who',['Correct: these changes are characteristic in the proper context.','A bland uniform pattern does not describe the characteristic PTC nuclei.','Anucleate squames are not the typical follicular-derived tumor nuclear pattern.','Foreign-body giant cells alone are not the defining papillary nuclear changes.']],
+ ['t24','A concentric laminated calcification in a papillary thyroid tumor is termed a:',['Hassall corpuscle','Psammoma body','Hürthle cell','Follicular colloid droplet'],1,'Psammoma bodies are characteristic calcific structures that may occur in papillary thyroid carcinoma.','papillary',['Hassall corpuscles are epithelial structures of the thymic medulla.','Correct: a psammoma body is a laminated calcific deposit.','A Hürthle cell is an oncocytic epithelial cell.','Colloid is a protein-rich follicular material, not a laminated calcification.']],
+ ['t25','What histologic finding is essential to distinguish conventional follicular thyroid carcinoma from follicular adenoma?',['Presence of any colloid','Number of aspirated follicular cells alone','Documented capsular and/or vascular invasion','C-cell calcitonin staining alone'],2,'The tumor–capsule–vascular interface must be examined; cytology alone does not distinguish these two lesions on the basis of invasion.','who',['Both benign and malignant follicular lesions may contain colloid.','Cell number on aspiration does not document invasion.','Correct: demonstrable invasion is the key distinguishing feature.','Calcitonin identifies the parafollicular lineage rather than follicular invasion.']],
+ ['t26','Which tumor lineage and stromal finding form the classic medullary thyroid carcinoma correlation?',['Follicular epithelial lineage with thymic corpuscles','Endothelial lineage with keratin pearls','Parathyroid lineage with abundant thyroid colloid','Parafollicular C-cell lineage with possible amyloid'],3,'Medullary carcinoma is derived from thyroid C cells; some tumors contain amyloid that can be demonstrated with Congo red.','medullary',['Follicular tumors do not produce thymic corpuscles.','Keratin pearls are not characteristic of endothelial or medullary thyroid tumors.','Parathyroid epithelium is distinct from thyroid C cells and lacks thyroid follicles.','Correct: C-cell differentiation and possible stromal amyloid support the correlation.']]
+);
 export const recall=[
  ['What is the thyroid architectural unit?','A follicle: a single epithelial lining surrounding a colloid-filled lumen.'],
  ['Name the main colloid protein.','Thyroglobulin.'],
@@ -63,5 +105,9 @@ export const recall=[
  ['Which cell surface contains NIS?','Basolateral surface of the follicular cell, toward blood.'],
  ['Where does TPO participate in hormone synthesis?','At the apical, colloid-facing surface.'],
  ['How is thyroid hormone released from the stored precursor?','Colloid is retrieved by follicular cells and thyroglobulin is processed in lysosomes to release T3/T4.'],
- ['What separates thyroid lobules?','Connective tissue septa extending from the capsule.']
+ ['What separates thyroid lobules?','Connective tissue septa extending from the capsule.'],
+ ['Which pattern suggests Graves disease?','Hyperplastic follicular epithelium with infoldings and active colloid resorption; correlate clinically.'],
+ ['What are the classic microscopic clues to Hashimoto thyroiditis?','Lymphoid germinal centers and oncocytic follicular cells, often with loss of follicles.'],
+ ['What finding distinguishes conventional follicular carcinoma from adenoma?','Documented capsular and/or vascular invasion on histologic evaluation.'],
+ ['What is the cellular origin of medullary thyroid carcinoma?','Parafollicular C cells; calcitonin is a lineage marker.']
 ];

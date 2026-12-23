@@ -19,3 +19,10 @@
 .rationale-correct{color:var(--good);font-weight:650}
 
 .answer:disabled{opacity:1;cursor:default}
+
+/* Keep active node explanations in view on desktop. */
+.map-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr);gap:20px;align-items:start}
+.map-layout .mind{grid-template-columns:repeat(2,minmax(0,1fr))}
+.map-side{position:sticky;top:24px;min-width:0}
+.map-side .feedback{overflow-wrap:anywhere}
+@media(max-width:850px){.map-layout{grid-template-columns:1fr;gap:4px}.map-side{position:static}.map-layout .mind{grid-template-columns:repeat(2,minmax(0,1fr))}}
