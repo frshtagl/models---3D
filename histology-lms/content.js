@@ -168,3 +168,37 @@ export const recall=[
  ['What is the typical capillary endothelium around follicles?','Fenestrated endothelium for endocrine exchange.'],
  ['Which stain in a panel supports follicular thyroid lineage?','Thyroglobulin immunohistochemistry, interpreted in context.']
 ];
+
+// Original, source-linked teaching scripts: concise listening units, not copied prose.
+export const listeningLessons=[
+ {id:'recognition',title:'01 · Recognizing normal thyroid',tag:'Slide recognition',sources:['leeds','guide','indiana'],parts:[
+  ['Start at low power','Begin by identifying many rounded or irregular follicular profiles. These are sections through three-dimensional follicles. Each closed lumen contains colloid, and the follicle is lined by a single layer of epithelium. A delicate connective tissue capsule surrounds the gland.'],
+  ['Move to high power','Identify the follicular epithelial rim, the centrally stored colloid and the intervening connective tissue. Small blood vessels occur in the stroma. Compare neighboring follicles: their sizes and epithelial heights are not necessarily identical.'],
+  ['Viva checkpoint','What distinguishes thyroid from parathyroid at low power? Thyroid has colloid-filled follicles. Parathyroid is organized chiefly in groups and cords of endocrine cells, with variable adipose tissue, rather than colloid-filled follicular lumina.']
+ ]},
+ {id:'follicular',title:'02 · Follicular cells and colloid',tag:'Cell biology',sources:['leeds','endotext'],parts:[
+  ['A polarized epithelial cell','A follicular cell has an apical surface facing its lumen and a basolateral surface facing interstitial fluid and the capillary network. This arrangement allows synthesis and extracellular storage of hormone precursors in the lumen, with eventual hormone release toward blood.'],
+  ['Colloid and its role','Colloid contains thyroglobulin, a large glycoprotein on which thyroid hormones are produced. Unlike most endocrine glands, the thyroid stores a substantial hormone precursor reservoir outside its cells. On routine staining, colloid is generally eosinophilic.'],
+  ['Viva checkpoint','Where are the thyroid hormone precursors stored? Within extracellular colloid in the follicular lumen, on thyroglobulin. Do not confuse the stored protein with circulating free hormone.']
+ ]},
+ {id:'synthesis',title:'03 · Hormone synthesis and release',tag:'Functional histology',sources:['endotext','leeds'],parts:[
+  ['Iodide uptake','Iodide is taken up from blood into follicular cells at the basolateral membrane through the sodium iodide symporter. It then reaches the apical side facing the follicular lumen. Thyroid peroxidase acts near this interface.'],
+  ['Organification, coupling and storage','Iodine is attached to tyrosine residues within thyroglobulin, and iodinated residues are coupled to form thyroid hormone. The hormone-containing thyroglobulin is retained extracellularly in colloid until retrieval.'],
+  ['Release toward blood','Follicular cells endocytose lumenal thyroglobulin. Its processing, including lysosomal digestion, releases thyroid hormones that can leave toward the blood. Thyroid stimulating hormone regulates these processes. Follow the polarity of the cell when drawing this sequence.']
+ ]},
+ {id:'c-cells',title:'04 · Parafollicular cells and stroma',tag:'Cell identification',sources:['ccells','indiana','microanatomy'],parts:[
+  ['Two endocrine cell populations','The follicular epithelium synthesizes thyroid hormones. Parafollicular cells, or C cells, synthesize calcitonin. They are associated with follicles or interfollicular tissue and generally do not reach the lumen.'],
+  ['Identification limits','Pale cells may suggest parafollicular cells, but routine hematoxylin and eosin staining does not reliably identify every C cell. Compare with the calcitonin immunostain in the virtual microscopy section.'],
+  ['Viva checkpoint','Explain why the capillary network is abundant. The thyroid is an endocrine gland. The capillaries support the exchange needed for substrate delivery and hormone release.']
+ ]},
+ {id:'reactive',title:'05 · Graves, Hashimoto and subacute thyroiditis',tag:'Clinical histology',sources:['graves-slide','hashimoto-slide','subacute-slide'],parts:[
+  ['Graves pattern','In Graves disease, follicular epithelial hyperplasia can produce crowded tall cells, epithelial infoldings and irregular colloid edges. Such features are interpreted together with clinical and biochemical findings. Scalloping alone is not diagnostic.'],
+  ['Hashimoto pattern','In Hashimoto thyroiditis, compare lymphoid aggregates and germinal centers with the usual interfollicular stroma. Follicular cells may become enlarged and granular and eosinophilic, often called oncocytic or Hürthle cells.'],
+  ['Granulomatous pattern','In subacute granulomatous thyroiditis, injury and disrupted follicles can be associated with multinucleated giant cells and inflammation. Compare actual teaching micrographs rather than treating one microscopic clue as a definitive diagnosis.']
+ ]},
+ {id:'tumors',title:'06 · Thyroid neoplasia essentials',tag:'Clinical histology',sources:['papillary','medullary','amyloid','who','fna'],parts:[
+  ['Papillary morphology','In papillary thyroid carcinoma, characteristic nuclear changes carry particular importance. Papillary architecture and laminated psammoma bodies may be present. Interpret the histological pattern as a whole.'],
+  ['Follicular morphology','A follicular-patterned lesion requires assessment of the relation of tumor to its capsule and blood vessels. Follicular carcinoma involves invasion, which cannot reliably be established by cytology of dispersed cells alone.'],
+  ['Medullary morphology','Medullary thyroid carcinoma arises from C cells. Calcitonin immunostaining and, in some examples, amyloid stromal deposits illustrate its different lineage. Congo red is a special stain for amyloid. These examples are educational and are not sufficient for individual diagnosis.']
+ ]}
+];
