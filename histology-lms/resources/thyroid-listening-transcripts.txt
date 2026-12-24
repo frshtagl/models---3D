@@ -1,5 +1,5 @@
 HISTOLAB — THYROID HISTOLOGY
-Six guided listening lessons
+7 guided listening lessons
 Original educational transcripts • source links included
 
 01 · Recognizing normal thyroid
@@ -115,3 +115,21 @@ WHO 2022 thyroid tumor classification update — https://pmc.ncbi.nlm.nih.gov/ar
 Endotext · Thyroid fine-needle aspiration — https://www.ncbi.nlm.nih.gov/books/NBK285544/
 
 ================================================================
+
+07 · How thyroid histology develops
+Developmental histology
+
+From pharyngeal bud to functional tissue
+Early thyroid progenitors appear in the floor of the pharynx and the gland develops at the front of the trachea. Within the developing organ, initially less organized epithelial precursors acquire polarity and form small follicles. Colloid secretion marks an important step toward functional differentiation.
+
+C cells and developmental evidence
+The ultimobranchial epithelium contributes the calcitonin-producing lineage. Although older textbooks emphasized a neural crest origin, mouse lineage-tracing experiments established an endodermal contribution to C cells. Human evidence is supportive; direct experimental tracing of human embryos is not the same evidence.
+
+Viva checkpoint: histology before full maturity
+Detecting thyroglobulin in an early specimen does not prove adult-level hormone output. Follicular organization, membrane polarity, enzyme expression and endocrine regulation mature across overlapping stages. Ectopic thyroid may retain recognizable follicles along the developmental migration pathway.
+
+Sources:
+Dom et al. · Human embryonic thyroid transcriptomics (2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC8270686/
+Johansson et al. · C-cell lineage evidence (2015) — https://pubmed.ncbi.nlm.nih.gov/26395490/
+Human fetal thyroid morphometry (1992) — https://pubmed.ncbi.nlm.nih.gov/1504461/
+Histopathological characterization of ectopic thyroid (2018) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5822907/
