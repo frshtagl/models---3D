@@ -1,6 +1,15 @@
 const ASSETS = /*ASSET_TABLE*/ {};
 const rate = new Map();
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
+const MAX_QUESTION_BYTES=4096;
+async function boundedBody(req){
+ if(!req.body)return '';
+ const reader=req.body.getReader(),decoder=new TextDecoder();let size=0,raw='';
+ try{
+  while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>MAX_QUESTION_BYTES){await reader.cancel();return null}raw+=decoder.decode(value,{stream:true})}
+  return raw+decoder.decode();
+ }finally{reader.releaseLock()}
+}
 export default {async fetch(req,env={}){
  const url=new URL(req.url);
  if(url.pathname==='/api/tutor/status'&&req.method==='GET')return json({configured:!!env.GEMINI_API_KEY});
@@ -9,8 +18,9 @@ export default {async fetch(req,env={}){
    if(!env.GEMINI_API_KEY)return json({error:'Gemini is not configured. Use the offline guide.'},503);
    if(req.headers.get('Origin')!==url.origin)return json({error:'Only same-origin requests permitted'},403);
    if(!req.headers.get('Content-Type')?.startsWith('application/json'))return json({error:'JSON required'},415);
-   if(Number(req.headers.get('Content-Length')||0)>4096)return json({error:'Question too large'},413);
-   let raw=await req.text();if(raw.length>4096)return json({error:'Question too large'},413);
+   if(Number(req.headers.get('Content-Length')||0)>MAX_QUESTION_BYTES)return json({error:'Question too large'},413);
+   let raw;try{raw=await boundedBody(req)}catch{return json({error:'Invalid request body'},400)}
+   if(raw===null)return json({error:'Question too large'},413);
    let q;try{q=JSON.parse(raw).question}catch{return json({error:'Invalid question'},400)}
    if(typeof q!=='string'||!q.trim()||q.length>1000)return json({error:'Question must contain 1–1000 characters'},400);
    // The private Site has owner-only access. A local deployment binds to loopback.

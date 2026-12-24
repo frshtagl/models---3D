@@ -10,6 +10,21 @@ assert.equal((await worker.fetch(req('/api/tutor',{method:'POST',body:'{}'}))).s
 assert.equal((await worker.fetch(req('/api/tutor',{method:'POST',body:'{}'}),{GEMINI_API_KEY:'test-not-real'})).status,403);
 assert.equal((await worker.fetch(req('/missing'))).status,404);
 assert.equal((await worker.fetch(req('/.env'))).status,404);
+const mockEnv={GEMINI_API_KEY:'test-not-real'},sameOrigin={Origin:'http://127.0.0.1:8787','Content-Type':'application/json'};
+const post=(body,headers=sameOrigin)=>req('/api/tutor',{method:'POST',headers,body,...(body instanceof ReadableStream?{duplex:'half'}:{})});
+let noCalls=globalThis.fetch;globalThis.fetch=async()=>{throw Error('Invalid payload reached provider')};
+try{
+ assert.equal((await worker.fetch(post('x'.repeat(4097)),mockEnv)).status,413);
+ assert.equal((await worker.fetch(post(JSON.stringify({question:'🙂'.repeat(1100)})),mockEnv)).status,413);
+ let cancelled=false,emitted=0;
+ const oversized=new ReadableStream({pull(c){c.enqueue(new Uint8Array(2048));emitted++},cancel(){cancelled=true}});
+ assert.equal((await worker.fetch(post(oversized),mockEnv)).status,413);
+ assert.ok(cancelled);assert.ok(emitted<6);
+ assert.equal((await worker.fetch(post('{oops'),mockEnv)).status,400);
+ assert.equal((await worker.fetch(post(JSON.stringify({question:'  '})),mockEnv)).status,400);
+ assert.equal((await worker.fetch(post(JSON.stringify({question:'a'.repeat(1001)})),mockEnv)).status,400);
+ assert.equal((await worker.fetch(post('{}',{Origin:sameOrigin.Origin,'Content-Type':'text/plain'}),mockEnv)).status,415);
+}finally{globalThis.fetch=noCalls}
 let old=globalThis.fetch;globalThis.fetch=async(url,options)=>{assert.match(url,/generativelanguage.googleapis.com/);assert.equal(options.headers['x-goog-api-key'],'test-not-real');assert.equal(JSON.parse(options.body).contents[0].parts[0].text,'What is colloid?');return Response.json({candidates:[{content:{parts:[{text:'Mocked, not live provider response.'}]}}]})};
-try{let res=await worker.fetch(req('/api/tutor',{method:'POST',headers:{Origin:'http://127.0.0.1:8787','Content-Type':'application/json'},body:JSON.stringify({question:'What is colloid?'})}),{GEMINI_API_KEY:'test-not-real'});assert.equal(res.status,200);assert.equal((await res.json()).answer,'Mocked, not live provider response.')}finally{globalThis.fetch=old}
-console.log('PASS: content integrity, static assets, offline status, same-origin guard, secret path, mocked Gemini response.');
+try{let res=await worker.fetch(req('/api/tutor',{method:'POST',headers:{Origin:'http://127.0.0.1:8787','Content-Type':'application/json'},body:JSON.stringify({question:'What is colloid?'})}),{GEMINI_API_KEY:'test-not-real'});assert.equal(res.status,200);assert.equal((await res.json()).answer,'Mocked, not live provider response.');for(let i=0;i<4;i++)assert.equal((await worker.fetch(post(JSON.stringify({question:'What is colloid?'})),mockEnv)).status,200);assert.equal((await worker.fetch(post(JSON.stringify({question:'What is colloid?'})),mockEnv)).status,429)}finally{globalThis.fetch=old}
+console.log('PASS: content integrity, static assets, offline status, same-origin guard, secret path, bounded request body, input validation, per-instance rate limit, mocked Gemini response.');
