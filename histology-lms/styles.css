@@ -62,3 +62,28 @@
 
 .focus-review{margin-top:20px}.focus-review h2{margin:10px 0 14px}.focus-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}.focus-stats>div{padding:12px;background:var(--bg);border-radius:12px;min-width:0}.focus-stats strong{font-size:27px;display:block;line-height:1.1;letter-spacing:-1px}.focus-stats small{font-size:12px;display:block;margin-top:6px}.focus-topics summary{cursor:pointer;color:var(--accent);font-weight:650}.topic-progress{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}.quiz-meta #bookmarkQuestion{margin-left:auto;min-height:44px}.quiz-meta #bookmarkQuestion[aria-pressed=true]{background:var(--soft);border-color:var(--accent);color:var(--accent)}.focus-link{font-size:13px;margin-top:8px;margin-bottom:0}
 @media(max-width:680px){.focus-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.focus-review .row button{min-height:44px;max-width:100%}.quiz-meta #bookmarkQuestion{margin-left:0}}
+
+/* Original sectional map with a real lumen/cell/stroma relationship. */
+.polarity-figure{margin:12px 0 16px;min-width:0;background:#f9f5fc;border:1px solid #d6c9e0;border-radius:17px;padding:12px;color:#3d244d}
+.polarity-svg{display:block;width:100%;max-width:460px;height:auto;margin:auto;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.diagram-title{font-size:12px;font-weight:750;letter-spacing:.65px}
+.polarity-canvas{position:relative;max-width:460px;margin:auto}
+.polarity-marker{position:absolute;transform:translate(-50%,-50%);padding:0;width:38px;height:38px;min-height:0;border-radius:50%;border:2px solid #553f78;background:#fff;color:#38245b;display:grid;place-items:center;font-size:14px;font-weight:750;box-shadow:0 2px 6px #38245b26}
+.polarity-marker.active{background:#0655ae;border:3px solid white;color:white}
+@media(max-width:420px){.polarity-marker{width:27px;height:27px;font-size:11px}.polarity-marker::after{content:'';position:absolute;inset:-7px;border-radius:50%}}
+.polarity-figure figcaption{display:flex;flex-wrap:wrap;gap:5px 13px;justify-content:center;font-size:12px;font-weight:650;line-height:1.4}
+.legend-iodide{color:#1559a7}.legend-hormone{color:#087346}
+.spatial-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.spatial-controls .node{display:flex;text-align:left;justify-content:flex-start;align-items:center;gap:8px;min-height:58px;padding:8px 10px;font-size:13px;line-height:1.3}
+.spatial-controls .step-number{width:25px;height:25px}
+@media(max-width:420px){.polarity-figure{padding:5px}.spatial-controls{grid-template-columns:1fr 1fr;gap:6px}.spatial-controls .node{padding:6px;gap:5px;font-size:12px;overflow-wrap:anywhere}.spatial-controls .step-number{width:22px;height:22px}}
+@media(max-width:680px){
+ #mapTabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ #mapTabs button{padding:7px 6px;font-size:12px;line-height:1.3;min-height:44px;overflow-wrap:anywhere}
+ .map-layout:has(.spatial-map){display:grid;grid-template-columns:1fr}
+ .map-layout:has(.spatial-map) .spatial-map{display:contents}
+ .map-layout:has(.spatial-map) .polarity-figure{order:0;margin-bottom:4px}
+ .map-layout:has(.spatial-map) .map-side{order:1}
+ .map-layout:has(.spatial-map) .spatial-controls{order:2;margin-top:14px}
+ .map-layout:has(.spatial-map) .map-side .feedback{margin-top:5px}
+}

@@ -69,10 +69,21 @@ export const clinic=[
  ['medullary','Medullary carcinoma','A C-cell-derived neuroendocrine tumor; calcitonin immunoreactivity and sometimes amyloid in the stroma connect this lesion with the parafollicular lineage.','medullary'],
  ['limits','Diagnostic safeguards','Normal and reactive thyroid can show overlapping features. Histology must be interpreted with sampling, clinical findings, appropriate laboratory tests and, when indicated, immunostains.','fna']
 ];
+// Original, simplified sectional diagram. Coordinates identify anatomical regions, not scale.
+export const polarityNodes=[
+ ['capillary','Capillary and stroma','Fenestrated capillaries in the connective tissue deliver iodide and receive released thyroid hormone. The epithelial basement membrane separates the follicular lining from the interstitium.','microanatomy', [80,318]],
+ ['nis-basal','Basolateral NIS','NIS is on the blood-facing membrane of the follicular cell. It accumulates iodide using the sodium gradient; it does not face the colloid.','endotext',[78,237]],
+ ['apical','Apical iodide transfer','Iodide passes from the thyrocyte across the apical membrane toward the lumen. The apical and basal surfaces are therefore functionally distinct.','endotext',[78,115]],
+ ['tpo','Apical TPO','At the apical interface, thyroid peroxidase uses hydrogen peroxide to enable iodination of tyrosine residues in thyroglobulin, and coupling forms iodothyronines.','endotext',[142,116]],
+ ['tg','Luminal storage','Thyroglobulin is secreted into the follicular lumen. Iodinated thyroglobulin stores hormone precursors extracellularly.','endotext',[220,53]],
+ ['retrieve','Apical retrieval','Thyroglobulin enters the follicular cell from the luminal side by endocytosis. Intracellular processing, including lysosomal proteolysis, releases T3 and T4.','endotext',[181,189]],
+ ['release','Basolateral secretion','Free T3 and T4 are delivered from the follicular cell across its basal side into the interstitium and circulation. The pink lumen is not a blood vessel or an excretory duct.','endotext',[183,237]]
+];
 export const maps=[
  {id:'architecture',title:'Microscopic architecture',center:'THYROID FOLLICLE',summary:'Identify the components and connect every tissue region to its function.',nodes:concepts,flow:false},
  {id:'synthesis',title:'Hormone synthesis & polarity',center:'BLOOD → FOLLICLE → BLOOD',summary:'Follow how a polarized follicular cell uses two surfaces and an extracellular reservoir.',nodes:synthesis,flow:true},
- {id:'clinical',title:'Clinical histology patterns',center:'MORPHOLOGY → CORRELATION',summary:'Compare tissue patterns and recognize where morphology is not sufficient for diagnosis. These are study descriptions, not diagnoses of the normal slide images.',nodes:clinic,flow:false}
+ {id:'clinical',title:'Clinical histology patterns',center:'MORPHOLOGY → CORRELATION',summary:'Compare tissue patterns and recognize where morphology is not sufficient for diagnosis. These are study descriptions, not diagnoses of the normal slide images.',nodes:clinic,flow:false},
+ {id:'polarity-section',title:'Follicle section',center:'POLARIZED THYROCYTE',summary:'Explore a magnified segment of the follicular wall: the pink lumen lies above the cuboidal lining; blood lies outside it. Select any numbered landmark. Original schematic, not a micrograph or calibrated scale.',nodes:polarityNodes,spatial:true}
 ];
 export const questions=[
  ['t01','What is the characteristic architectural unit of normal thyroid?',['Acinus with an excretory duct','Colloid-filled follicle','Islet of endocrine cells','Solid cords without lumina'],1,'Follicles with a single epithelial lining and colloid-filled lumen distinguish thyroid.','leeds'],

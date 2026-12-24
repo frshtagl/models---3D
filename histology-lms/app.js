@@ -18,7 +18,53 @@ function slide(){let ix=0,zoom=1,dx=0,dy=0,labels=true,drag=null;page.innerHTML=
 function transform(){let v=$('#viewport');let limitX=v.clientWidth*(zoom-1)/2,limitY=v.clientHeight*(zoom-1)/2;dx=Math.max(-limitX,Math.min(limitX,dx));dy=Math.max(-limitY,Math.min(limitY,dy));$('#plane').style.transform=`translate(${dx}px,${dy}px) scale(${zoom})`;$('#zoom').textContent=zoom.toFixed(1)+'× digital zoom';$('#minus').disabled=zoom<=1;$('#plus').disabled=zoom>=4}
 function update(){const s=slides[ix];$('#thumbs').innerHTML=slides.map((t,i)=>`<button class="thumb ${i===ix?'selected':''}" data-slide="${i}"><img src="${t.file}" alt="">${t.title}</button>`).join('');$('#plane').innerHTML=`<img src="${s.file}" alt="${s.desc}" draggable="false">`+(labels?s.spots.map((a,i)=>`<button class="spot" style="left:${a[0]}%;top:${a[1]}%" data-spot="${i}" aria-label="${a[2]}">${i+1}</button>`).join(''):'');$('#credit').innerHTML=`Berkshire Community College Bioscience Image Library · CC0 1.0 · <a href="${imageSource(s)}" target="_blank" rel="noopener">Image source ↗</a>`;$('#slideTitle').textContent=s.title;$('#slideText').textContent=s.mag+' — '+s.desc;$('#spotText').textContent=s.spots.length?'Select a numbered landmark.':'Compare colloid contours and follicular lining.';$('#labels').textContent=labels?'Hide labels':'Show labels';document.querySelectorAll('[data-slide]').forEach(b=>b.onclick=()=>{ix=+b.dataset.slide;zoom=1;dx=dy=0;update()});document.querySelectorAll('[data-spot]').forEach(b=>b.onclick=()=>{let a=s.spots[+b.dataset.spot];$('#spotText').textContent=a[2]+': '+a[3]});transform()}
 $('#plus').onclick=()=>{zoom=Math.min(4,zoom+.5);transform()};$('#minus').onclick=()=>{zoom=Math.max(1,zoom-.5);transform()};$('#reset').onclick=()=>{zoom=1;dx=dy=0;transform()};$('#labels').onclick=()=>{labels=!labels;update()};let v=$('#viewport');v.onkeydown=e=>{if(e.target!==v)return;const key=e.key;if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','=','-','Home'].includes(key))return;if(key.startsWith('Arrow')&&zoom===1)return;e.preventDefault();if(key==='Home'){zoom=1;dx=dy=0}else if(key==='+'||key==='='){zoom=Math.min(4,zoom+.5)}else if(key==='-'){zoom=Math.max(1,zoom-.5)}else if(key==='ArrowLeft')dx+=40;else if(key==='ArrowRight')dx-=40;else if(key==='ArrowUp')dy+=40;else if(key==='ArrowDown')dy-=40;transform()};v.onpointerdown=e=>{if(e.target.closest('button'))return;drag=[e.clientX-dx,e.clientY-dy];v.setPointerCapture(e.pointerId)};v.onpointermove=e=>{if(drag){dx=e.clientX-drag[0];dy=e.clientY-drag[1];transform()}};v.onpointerup=v.onpointercancel=()=>drag=null;$('#slideDone').onclick=()=>{complete('slide');$('#slideDone').textContent='Reviewed ✓'};update()}
-function mind(){let mapIx=0,sel=0;page.innerHTML=heading('CONCEPT MAPS','Connect the concepts.','Explore architecture, hormone synthesis and clinical patterns as distinct maps.')+`<div class="card"><div class="row" id="mapTabs" aria-label="Concept maps"></div><p class="muted section" id="mapSummary"></p><div class="map-layout"><div id="nodes"></div><div class="map-side"><div id="detail" aria-live="polite" class="feedback"></div><button id="mindDone" class="primary">Mark map reviewed</button></div></div></div>`;function redraw(){let m=maps[mapIx],c=m.nodes[sel];$('#mapTabs').innerHTML=maps.map((m,i)=>`<button class="${i===mapIx?'selected':''}" data-map="${i}" aria-pressed="${i===mapIx}">${m.title}</button>`).join('');$('#mapSummary').textContent=m.summary;let nodes=$('#nodes');nodes.className=m.flow?'path-map':'mind';nodes.innerHTML=`<div class="node center">${m.center}</div>`+m.nodes.map((c,i)=>`<button class="node ${i===sel?'selected':''}" data-node="${i}" aria-pressed="${i===sel}">${m.flow?`<span class="step-number">${i+1}</span>`:''}${c[1]}</button>`).join('');$('#detail').innerHTML=`<h3>${c[1]}</h3><p>${c[2]}</p>${source(c[3])}`;$('#mindDone').textContent=(state.mapsDone||[]).includes(m.id)?'Reviewed ✓':'Mark map reviewed';document.querySelectorAll('[data-map]').forEach(b=>b.onclick=()=>{mapIx=+b.dataset.map;sel=0;redraw();document.querySelector('[data-map="'+mapIx+'"]').focus()});document.querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>{sel=+b.dataset.node;redraw();document.querySelector('[data-node="'+sel+'"]').focus()})}$('#mindDone').onclick=()=>{const m=maps[mapIx];state.mapsDone??=[];if(!state.mapsDone.includes(m.id))state.mapsDone.push(m.id);complete('mind');save();$('#mindDone').textContent='Reviewed ✓'};redraw()}
+function follicleSection(m,sel){
+ const marks=m.nodes.map((n,i)=>`<button class="polarity-marker ${i===sel?'active':''}" style="left:${n[4][0]/330*100}%;top:${n[4][1]/354*100}%" data-marker="${i}" aria-label="Landmark ${i+1}: ${n[1]}" aria-pressed="${i===sel}">${i+1}</button>`).join('');
+ return `<figure class="polarity-figure"><div class="polarity-canvas"><svg class="polarity-svg" viewBox="0 0 330 354" role="img" aria-labelledby="polarity-title polarity-desc">
+ <title id="polarity-title">Magnified thyroid follicular wall, sectional schematic</title><desc id="polarity-desc">Colloid at the top, adjacent epithelial cells in the middle, basement membrane and connective tissue below, with a capillary at the bottom. Blue arrows show iodide moving from blood to lumen; green arrows show retrieval and hormone release toward blood. Seven numbered landmark buttons overlay the section and correspond to the controls below.</desc>
+ <defs><marker id="ionArrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7z" fill="#1565c0"/></marker><marker id="hormoneArrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7z" fill="#087f55"/></marker></defs>
+ <rect x="6" y="7" width="318" height="108" rx="14" fill="#fbdce5"/>
+ <text x="165" y="26" text-anchor="middle" fill="#79314f" class="diagram-title">FOLLICULAR LUMEN</text>
+ <g fill="#bf6d92" opacity=".7">${[[44,53],[102,67],[143,44],[260,80],[285,40],[214,82],[64,80],[180,45]].map(([x,y])=>`<path d="M${x-8} ${y} q4 -9 9 0 t9 0" fill="none" stroke="#bf6d92" stroke-width="3" stroke-linecap="round"/>`).join('')}</g>
+ <text x="165" y="99" text-anchor="middle" fill="#79314f" font-size="13">Colloid · thyroglobulin</text>
+ <rect x="6" y="115" width="318" height="122" rx="5" fill="#eadcf7" stroke="#9d83bf" stroke-width="2"/>
+ <path d="M44 115 V237 M165 115 V237 M226 115 V237 M290 115 V237" stroke="#9d83bf" stroke-width="2" fill="none"/>
+ <path d="M44 115H226 V237H44Z" fill="#e4d2f8" stroke="#9d83bf" stroke-width="2"/>
+ <path d="M165 115 V237" stroke="#9d83bf" stroke-width="2"/>
+ <g fill="#8266b0" stroke="#583e87"><ellipse cx="26" cy="202" rx="11" ry="14"/><ellipse cx="119" cy="211" rx="18" ry="14"/><ellipse cx="207" cy="211" rx="12" ry="14"/><ellipse cx="258" cy="202" rx="15" ry="14"/><ellipse cx="309" cy="202" rx="10" ry="14"/></g>
+ <path d="M7 115 H323" stroke="#8b5b9f" stroke-width="4"/>
+ <text x="234" y="142" font-size="12" fill="#53377b">Apical</text><text x="233" y="231" font-size="12" fill="#53377b">Basal</text>
+ <rect x="6" y="240" width="318" height="5" rx="2" fill="#b78e45"/>
+ <rect x="6" y="246" width="318" height="55" rx="5" fill="#e4efdf"/>
+ <text x="226" y="267" fill="#385e42" font-size="12">Stroma</text>
+ <rect x="6" y="302" width="318" height="44" rx="20" fill="#f5bdc8" stroke="#b74d64" stroke-width="2"/>
+ <g fill="#b74d64" opacity=".85"><ellipse cx="32" cy="322" rx="12" ry="6" transform="rotate(-12 32 322)"/><ellipse cx="126" cy="326" rx="12" ry="6"/><ellipse cx="280" cy="323" rx="12" ry="6" transform="rotate(12 280 323)"/></g>
+ <text x="215" y="334" text-anchor="middle" font-size="12" fill="#7b2843">Capillary</text>
+ <g fill="none" stroke-width="3.7" stroke-linecap="round"><path d="M78 304 V274 M78 240 V151" stroke="#1565c0" marker-end="url(#ionArrow)"/><path d="M92 122 Q100 114 109 105" stroke="#1565c0" marker-end="url(#ionArrow)"/><path d="M182 114 V167" stroke="#087f55" marker-end="url(#hormoneArrow)"/><path d="M181 212 V267" stroke="#087f55" marker-end="url(#hormoneArrow)"/><path d="M183 294 V312" stroke="#087f55" marker-end="url(#hormoneArrow)"/></g>
+ <text x="98" y="179" fill="#1565c0" font-size="12" font-weight="700">I⁻</text><text x="199" y="291" fill="#087f55" font-size="12" font-weight="700">T3/T4</text>
+ </svg>${marks}</div><figcaption><span class="legend-iodide">↑ Iodide uptake</span><span class="legend-hormone">↓ Retrieval &amp; release</span><span>Gold line: basement membrane</span></figcaption></figure>`;
+}
+function mind(){
+ let mapIx=0,sel=0;
+ page.innerHTML=heading('CONCEPT MAPS','Connect the concepts.','Explore architecture, hormone synthesis, clinical patterns and a spatial follicle section.')+`<div class="card"><div class="row" id="mapTabs" aria-label="Concept maps"></div><p id="mapProgress" class="muted section"></p><p class="muted" id="mapSummary"></p><div class="map-layout"><div id="nodes"></div><div class="map-side"><div id="detail" aria-live="polite" class="feedback"></div><button id="mindDone" class="primary">Mark map reviewed</button></div></div></div>`;
+ function redraw(){
+  let m=maps[mapIx],c=m.nodes[sel],reviewed=maps.filter(m=>(state.mapsDone||[]).includes(m.id)).length;
+  $('#mapTabs').innerHTML=maps.map((m,i)=>`<button class="${i===mapIx?'selected':''}" data-map="${i}" aria-pressed="${i===mapIx}">${m.title}${(state.mapsDone||[]).includes(m.id)?' ✓':''}</button>`).join('');
+  $('#mapProgress').textContent=`${reviewed} of ${maps.length} maps reviewed`;
+  $('#mapSummary').textContent=m.summary;
+  let nodes=$('#nodes');nodes.className=m.spatial?'spatial-map':m.flow?'path-map':'mind';
+  const controls=m.nodes.map((c,i)=>`<button class="node ${i===sel?'selected':''}" data-node="${i}" aria-pressed="${i===sel}">${m.flow||m.spatial?`<span class="step-number">${i+1}</span>`:''}${c[1]}</button>`).join('');
+  nodes.innerHTML=m.spatial?follicleSection(m,sel)+`<div class="spatial-controls">${controls}</div>`:`<div class="node center">${m.center}</div>`+controls;
+  $('#detail').innerHTML=`<h3>${m.spatial?(sel+1)+'. ':''}${c[1]}</h3><p>${c[2]}</p>${source(c[3])}`;
+  $('#mindDone').textContent=(state.mapsDone||[]).includes(m.id)?'Reviewed ✓':'Mark map reviewed';
+  document.querySelectorAll('[data-map]').forEach(b=>b.onclick=()=>{mapIx=+b.dataset.map;sel=0;redraw();document.querySelector('[data-map="'+mapIx+'"]').focus()});
+  document.querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>{sel=+b.dataset.node;redraw();document.querySelector('[data-node="'+sel+'"]').focus()});
+  document.querySelectorAll('[data-marker]').forEach(b=>b.onclick=()=>{sel=+b.dataset.marker;redraw();document.querySelector('[data-marker="'+sel+'"]').focus()});
+ }
+ $('#mindDone').onclick=()=>{const m=maps[mapIx];state.mapsDone??=[];if(!state.mapsDone.includes(m.id))state.mapsDone.push(m.id);complete('mind');save();redraw()};
+ redraw();
+}
+
 function quiz(){
  state.topicBest??={};
  const progress=summarize(questions,state.questionProgress);
