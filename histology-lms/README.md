@@ -1,6 +1,6 @@
 # HistoLab · Thyroid
 A responsive, Apple-inspired histology LMS prototype. No dependencies. Node 22+.
-Includes lesson, three actual H&E micrographs, zoom/pan/landmarks (including keyboard navigation), external Histology Guide MH 151, three interactive maps, 40 source-linked MCQs (all with option-by-option rationales, selectable topic sets and missed-question retries), twenty-one spaced-recall cards, dark/light modes, always-visible six-section mobile navigation, and a Gemini-ready tutor. Learning progress is browser-local. This is not a multi-user gradebook, clinical diagnostic tool, or calibrated microscope.
+Includes lesson, three actual H&E micrographs, zoom/pan/landmarks (including keyboard navigation), external Histology Guide MH 151, nine guided comparison micrographs linked to University of Utah WebPath, three interactive maps, 40 source-linked MCQs (all with option-by-option rationales, selectable topic sets and missed-question retries), twenty-one spaced-recall cards, dark/light modes, always-visible six-section mobile navigation, and a Gemini-ready tutor. Learning progress is browser-local. This is not a multi-user gradebook, clinical diagnostic tool, or calibrated microscope.
 
 ## Run
 ```sh

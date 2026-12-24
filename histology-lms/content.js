@@ -19,12 +19,27 @@ export const sources=[
  ['microanatomy','Endotext · Thyroid microanatomy and physiology','https://www.ncbi.nlm.nih.gov/books/NBK285554/'],
  ['spectrum','The Spectrum of Endocrine Pathology · Thyroid','https://pmc.ncbi.nlm.nih.gov/articles/PMC10024030/'],
  ['ihc','Thyroid neoplasms · Immunohistochemistry','https://pmc.ncbi.nlm.nih.gov/articles/PMC10266214/'],
- ['para-lab','Indiana University · Parathyroid teaching atlas','https://vmicro.iusm.iu.edu/hs_vm/ppt/endocrine_students.pdf#page=16']
+ ['para-lab','Indiana University · Parathyroid teaching atlas','https://vmicro.iusm.iu.edu/hs_vm/ppt/endocrine_students.pdf#page=16'],
+ ['graves-slide','University of Utah WebPath · Graves disease (high power)','https://webpath.med.utah.edu/ENDOHTML/ENDO023.html'],
+ ['hashimoto-slide','University of Utah WebPath · Hashimoto thyroiditis (high power)','https://webpath.med.utah.edu/ENDOHTML/ENDO018.html'],
+ ['subacute-slide','University of Utah WebPath · Subacute granulomatous thyroiditis','https://webpath.med.utah.edu/ENDOHTML/ENDO019.html']
 ];
 export const slides=[
  {id:'low',title:'Follicular architecture',mag:'40× source magnification',file:'assets/low.jpg',ref:'46560660225',desc:'Survey the gland: numerous rounded and irregular follicular profiles with eosinophilic luminal colloid.',spots:[[56,60,'Colloid','Homogeneous eosinophilic content within the follicle.']]},
  {id:'high',title:'Follicular lining',mag:'100× source magnification',file:'assets/high.jpg',ref:'47435785522',desc:'Inspect the follicular wall and the intervening connective tissue. Cell heights vary between follicles.',spots:[[74.6,22.1,'Colloid','Thyroglobulin-rich material stored in the follicular lumen.'],[69.5,18,'Follicular epithelium','The cellular rim surrounding a follicular lumen.'],[65,33,'Interfollicular tissue','Connective tissue between the follicles contains small vessels and stromal cells.']]},
  {id:'scallop',title:'Scalloped colloid',mag:'100× source magnification',file:'assets/scallop.jpg',ref:'47435785862',desc:'Irregular scalloped edges of colloid may reflect reabsorption. Morphology alone does not establish a patient diagnosis.',spots:[]}
+];
+// External, source-reviewed teaching micrographs; images stay on their university host.
+export const slideComparisons=[
+ {id:'ccells',group:'Normal comparisons',title:'C-cell immunohistochemistry',type:'Calcitonin stain',task:'Locate stained C cells near and between follicles. Why is this stain more helpful than routine H&E for identifying their lineage?'},
+ {id:'parathyroid',group:'Normal comparisons',title:'Normal parathyroid',type:'Microscopic comparison',task:'Look for endocrine cell clusters and variable adipose tissue. Contrast the absence of colloid-filled follicles with the thyroid survey image.'},
+ {id:'graves-slide',group:'Clinical patterns',title:'Graves disease',type:'High power',task:'Find tall follicular cells, epithelial infoldings and scalloped colloid margins. Compare this pattern with the normal slide; the pattern alone is not a diagnosis.'},
+ {id:'hashimoto-slide',group:'Clinical patterns',title:'Hashimoto thyroiditis',type:'High power',task:'Identify the lymphoid follicle and enlarged eosinophilic oncocytic (Hürthle) cells. Compare the inflammatory background with normal thyroid stroma.'},
+ {id:'subacute-slide',group:'Clinical patterns',title:'Granulomatous thyroiditis',type:'Microscopic view',task:'Look for multinucleated giant cells next to injured follicles and inflammation. Distinguish the appearance from an intact follicular wall.'},
+ {id:'goiter',group:'Clinical patterns',title:'Multinodular goiter',type:'Low power',task:'Compare the variable, dilated follicular profiles and attenuated lining with the normal survey image.'},
+ {id:'papillary',group:'Clinical patterns',title:'Papillary thyroid carcinoma',type:'High power',task:'Look for a laminated psammoma body and the characteristic nuclear changes. Interpret those clues together rather than using one feature alone.'},
+ {id:'medullary',group:'Clinical patterns',title:'Medullary thyroid carcinoma',type:'Microscopic view',task:'Contrast the densely cellular tumor with adjacent normal follicles. Locate the hyaline material that may represent amyloid.'},
+ {id:'amyloid',group:'Clinical patterns',title:'Amyloid in medullary carcinoma',type:'Congo red stain',task:'Compare the highlighted stromal deposits with the previous routine microscopic view. This special stain illustrates the material, not a stand-alone tumor diagnosis.'}
 ];
 export function imageSource(s){return 'https://commons.wikimedia.org/wiki/File:'+ (s.id==='scallop'?'Scalloped_Colloid_in_Follicles_of_the_Human_Thyroid_Gland':'Follicular_Arrangement_of_the_Human_Thyroid_Gland')+'_('+s.ref+').jpg'}
 export const concepts=[
